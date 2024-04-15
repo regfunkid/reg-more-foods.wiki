@@ -1,3 +1,6 @@
+# NOTE
+This Wiki is still under development, as I literally just created this as I uploaded the pack. Please hold for additions!
+
 ## Summary
 The More Foods Datapack uses the new Components added to Minecraft 1.20.5 to add new foods to the game! Currently, there are over 30 new food options, as well as some Advancements to look for. This pack is currently in Beta, and I would greatly appreciate any playtesters who want to try it out! Give me any feedback you may have, I'll be updating it soon.
 
