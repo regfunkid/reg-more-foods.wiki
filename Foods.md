@@ -1,5 +1,5 @@
 ## List of currently added foods
-This list is a bit expansive, as it wouldn't make sense to have an entire page dedicated to each food.
-Instead, i'm going to list each food with its texture, and its food values (along with any added effects).
+This list may increase with time as I update the Datapack, but it should have all the most recent additions in it.
+If i'm missing anything, send me a message!
 
-* 
+* (TO BE ADDED) 
