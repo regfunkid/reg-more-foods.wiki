@@ -3,7 +3,7 @@ The More Foods Datapack uses the new Components added to Minecraft 1.20.5 to add
 
 This wiki will contain all the foods in the most recent update of the pack, as well as useful information like their Nutrition and Saturation values, as well as where you can find them or how you can craft them.
 
-If there is any particular food or item you're looking for, you can look it up using the search bar in the sidebar on the right of the wiki!
+If there is any particular food or item you're looking for, you can look it up using the "Find a Page "area of the sidebar on the right of the wiki!
 ### Install Instructions
 You can go to [this page](https://modrinth.com/datapack/reg-more-foods/versions), which will take you directly to the downloads. Further instructions are there.
 
