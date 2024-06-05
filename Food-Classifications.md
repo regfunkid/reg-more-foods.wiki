@@ -12,4 +12,4 @@ An **Appetizer** is, in the interests of this pack, a snack or dessert. **Appeti
 ### Drinks
 **Drinks** are... drinks. Any food that can be consumed in a bottle or other drinking-apparatus is a **Drink**. 
 ### Ingredients
-If the food can be used to make other foods, it's an **Ingredient**. Typically shares attributes with Sides, so most food descriptions may include both a Side and an Ingredient in their "Classification" field if it is one.
+If the food can be used to make other foods, it's an **Ingredient**. Typically shares attributes with Sides, so most food descriptions may include both a Side and an **Ingredient** in their "Classification" field if it is one.
