@@ -5,7 +5,9 @@ This wiki will contain all the foods in the most recent update of the pack, as w
 
 If there is any particular food or item you're looking for, you can look it up using the "Find a Page..." area of the sidebar on the right of the wiki!
 ### Install Instructions
-You can go to [this page](https://modrinth.com/datapack/reg-more-foods/versions), which will take you directly to the downloads. Further instructions are there.
+You can go to [this page](https://modrinth.com/datapack/reg-more-foods/versions), which will take you directly to the downloads. Downloading a version is as easy as a clicking a single button!
+
+You can also find Reg's More Foods on [Planet Minecraft](https://www.planetminecraft.com/data-pack/reg-s-more-foods-datapack/) as well, however it will only have the most recent version (unlike Modrinth which has every version).
 
 ### Update Instructions
 If this pack is updated and you have an older version, you can simply overwrite it with the newer version. Any items crafted or gained from the previous version will be retained, but their recipes or text may be changed when crafting them again.
