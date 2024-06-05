@@ -14,6 +14,7 @@ It also grants a level 1 Absorption status effect for 1 minutes and 60 seconds.
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
+|![a balanced breakfast icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/7c50e024-c5f6-4db9-9a51-7fabba2398bd)|**[[A Balanced Breakfast\|Advancements#a-balanced-breakfast]]**|Between 6AM-11AM, consume: a Bowl of Cereal, any bottled drink, and either a Croissant, Apple, any Fried Egg, or Banana|**[[Extra Dietary Options\|Advancements#extra-dietary-options]]**|---| `morefoods:crafted_food`
 |![drinkoholic icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/a7ff6fd9-9ff8-4597-a3ed-5996cc950718)|**[[Drinkoholic\|Advancements#drinkoholic]]**|Drink every beverage that has been added by the Reg's More Foods pack|**Extra Dietary Options**| Consume *each* of the following foods at least once:     Apple Juice, Golden Apple Juice, Hot Cocoa, Fruit Punch, Yogurt, Tea, and Coffee | `morefoods:drinkoholic`
 |![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/7c7870be-45a9-4f8b-8af3-0c699827dd7c)|**[[The Gourmand\|Advancements#the-gourmand]]**|Eat every food added by the More Foods Datapack, and probably still be hungry somehow|N/A|Consume *all* food and drink items added by the Reg's More Foods pack| `morefoods:the_gourmand`
 ### Data
