@@ -11,5 +11,7 @@ An **Appetizer** is, in the interests of this pack, a snack or dessert. **Appeti
 **Sides** are foods that don't fit the other categories. **Sides** tend to be Ingredients, which aren't really Appetizers as they can't be eaten whenever a player wishes, but also aren't filling enough to be an Entrée nor a Starter. They're like the awkward middle child of the classification family.
 ### Drinks
 **Drinks** are... drinks. Any food that can be consumed in a bottle or other drinking-apparatus is a **Drink**. 
+
+All **Drinks** can be consumed at any time, regardless of hunger level. They're like Appetizers in that respect.
 ### Ingredients
 If the food can be used to make other foods, it's an **Ingredient**. Typically shares attributes with Sides, so most food descriptions may include both a Side and an **Ingredient** in their "Classification" field if it is one.
