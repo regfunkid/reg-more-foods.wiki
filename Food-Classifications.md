@@ -8,6 +8,8 @@ An **Appetizer** is, in the interests of this pack, a snack or dessert. **Appeti
 
 **Appetizers** tend to also be able to be eaten faster than other foods, making them great for loading up on before topping off the hunger bar with a Starter or an Entrée to stack up a lot of saturation, making regenerating a lot of health easier to do.
 ### Sides
-**Sides** are foods that don't fit the other categories. **Sides** tend to be ingredients, which aren't really Appetizers as they can't be eaten whenever a player wishes, but also aren't filling enough to be an Entrée nor a Starter. They're like the awkward middle child of the classification family.
+**Sides** are foods that don't fit the other categories. **Sides** tend to be Ingredients, which aren't really Appetizers as they can't be eaten whenever a player wishes, but also aren't filling enough to be an Entrée nor a Starter. They're like the awkward middle child of the classification family.
 ### Drinks
 **Drinks** are... drinks. Any food that can be consumed in a bottle or other drinking-apparatus is a **Drink**. 
+### Ingredients
+If the food can be used to make other foods, it's an **Ingredient**. Typically shares attributes with Sides, so most food descriptions may include both a Side and an Ingredient in their "Classification" field if it is one.
