@@ -1,4 +1,4 @@
-Reg's More Foods has 5 types of foods. These classifications have no in-game uses, but are referenced in this Wiki as well as the in-game Gourmand's Digest Cookbook.
+_Reg's More Foods_ has 5 types of foods. These classifications have no in-game uses, but are referenced in this Wiki as well as the in-game [Gourmand's Digest](https://github.com/regfunkid/reg-more-foods/wiki/Gourmands-Digest) Cookbook.
 ### Entrées
 **Entrées** are foods that are large enough to be considered meals on their own. Typically, eating an **Entrée** will be enough to fill a player's hunger bar (unless it's completely empty).
 ### Starters (Small Entrées)
