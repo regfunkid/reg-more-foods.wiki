@@ -1,0 +1,20 @@
+**Apple Pie** is a [[starter|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#starters-small-entr%C3%A9es]] that can be consumed for a medium amount of nutrition and saturation.
+### Obtaining
+#### Crafting
+
+|Ingredients|Recipe|
+|-|-|
+|3 Apples, 2 Wheat, 2 Sugar, 1 Milk Bucket, 1 Egg ||
+
+### Usage
+Eating **Apple Pie** restores 8 Hunger Points (4 🍗) and 4.8 saturation.
+
+### Advancements
+
+|Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/7c7870be-45a9-4f8b-8af3-0c699827dd7c)|**The Gourmand**|Eat every food added by the More Foods Datapack, and probably still be hungry somehow|N/A|Consume *all* food and drink items added by the Reg's More Foods pack| `morefoods:the_gourmand`
+### Data
+|Icon|Name|Item ID|
+|:-:|:-:|:-:|
+||Apple Juice|`apple_juice`|
