@@ -1,0 +1,1 @@
+Placeholder for the Bottle of Coffee page.
