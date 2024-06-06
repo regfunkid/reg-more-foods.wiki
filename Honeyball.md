@@ -1,4 +1,4 @@
-**Honeyballs** are a [[starter|Food-Classifications#starters]] that can be consumed for a medium amount of nutrition and a small amount of saturation.
+**Honeyballs** are a [[starter|Food-Classifications#starters]] that can be consumed for a medium amount of nutrition and a small amount of saturation. It was added in [[Version 1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]].
 
 They have the lore description: _"Slow to eat, but also doubles as a slimeball for recipes!"_
 ### Obtaining
