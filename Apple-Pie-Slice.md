@@ -16,7 +16,7 @@ They can also be eaten in 1 second, compared to regular foods taking 1.6 seconds
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/7c7870be-45a9-4f8b-8af3-0c699827dd7c)|**[[The Gourmand\|Advancements#the-gourmand]]**|Eat every food added by the More Foods Datapack, and probably still be hungry somehow|N/A|Consume *all* food and drink items added by the Reg's More Foods pack| `morefoods:the_gourmand`
+|![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/79abbc9a-1832-439c-8c63-f2a105dfb1b1)|[[The Gourmand\|Advancements#the-gourmand]]|Eat every consumable item added by the More Foods Datapack, and probably still be hungry somehow|[[Reg's More Foods\|Advancements#regs-more-foods]]|Consume *all* food and drink items added by the Reg's More Foods pack| `morefoods:the_gourmand`
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
