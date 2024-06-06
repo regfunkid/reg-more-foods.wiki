@@ -1,0 +1,25 @@
+**Bottle of Golden Apple Juice** is a [[drink|Food-Classifications#drinks]] that can be consumed for a medium amount of nutrition and saturation.
+It was added in [[Version 1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]].
+### Obtaining
+#### Crafting
+
+|Ingredients|Recipe|
+|-|-|
+|2 Golden Apples, 1 Sugar, <br>1 Milk Bucket, 3 Glass Bottles|![golden apple juice recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/fcb25d56-ca34-46a3-be72-5b6122687b99)|
+
+### Usage
+Consuming a **Bottle of Golden Apple Juice** restores 6 Hunger Points (3 🍗) and 10.8 saturation.
+
+It also grants a level 1 Speed status effect for 1 minute, a level 2 Regeneration effect for 5 seconds, and a level 2 Absorption effect for 2 minutes.
+
+**Bottles of Golden Apple Juice** are essentially a more efficient Golden Apple, as it provides the same benefits as eating a Golden Apple would, but also grants and extra third bottle in its recipe as well as a Speed effect.
+### Advancements
+
+|Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|![drinkoholic icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/a7ff6fd9-9ff8-4597-a3ed-5996cc950718)|**[[Drinkoholic\|Advancements#drinkoholic]]**|Drink every beverage that has been added by the Reg's More Foods pack|[[Extra Dietary Options\|Advancements#extra-dietary-options]]| Consume *each* of the following foods at least once: <br>Apple Juice, Golden Apple Juice, Hot Cocoa, Fruit Punch, Yogurt, Tea, and Coffee | `morefoods:drinkoholic`
+|![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/79abbc9a-1832-439c-8c63-f2a105dfb1b1)|[[The Gourmand\|Advancements#the-gourmand]]|Eat every consumable item added by the More Foods Datapack, and probably still be hungry somehow|[[Reg's More Foods\|Advancements#regs-more-foods]]|Consume *all* food and drink items added by the Reg's More Foods pack| `morefoods:the_gourmand`
+### Data
+|Icon|Name|Item ID|
+|:-:|:-:|:-:|
+|![golden apple juice icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/8a55daa8-bbf0-430d-8cb1-d52d19648097)|Bottle of Golden Apple Juice|`golden_apple_juice`|
