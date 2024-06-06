@@ -1,4 +1,4 @@
-**Apple Pie** is a [[starter|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#starters-small-entr%C3%A9es]] that can be consumed for a medium amount of nutrition and saturation.
+**Apple Pie** is a [[starter|Food-Classifications#starters]] that can be consumed for a medium amount of nutrition and saturation.
 ### Obtaining
 #### Crafting
 
