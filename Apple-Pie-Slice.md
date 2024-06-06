@@ -1,4 +1,4 @@
-**Apple Pie Slices** are an [[appetizer|Food-Classifications#appetizers]] that can be consumed for a small amount of nutrition and saturation.
+**Apple Pie Slices** are an [[appetizer|Food-Classifications#appetizers]] that can be consumed for a small amount of nutrition and saturation. It was added in [[Version 1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]].
 
 They are a cheaper, lighter version of [[Apple Pie]] that require less ingredients to craft, but conversely restore less hunger and saturation.
 ### Obtaining
