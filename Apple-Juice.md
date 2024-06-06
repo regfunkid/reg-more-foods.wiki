@@ -1,4 +1,4 @@
-**Apple Juice** is a [[drink|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#drinks]] that can be consumed for a small amount of nutrition and saturation.
+**Apple Juice** is a [[drink|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#drinks]] that can be consumed for a small amount of nutrition and saturation. It was added in [[Version 1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]].
 ### Obtaining
 #### Crafting
 
