@@ -21,7 +21,7 @@ It also grants a level 2 Absorption status effect for 1 minute.
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |![accidental alchemy icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/e39eae43-7f71-4a7c-b7f4-21c06d1adb03)|[[Accidental Alchemy\|Advancements#accidental-alchemy]]|Craft a Slime Block from Honeyballs|**[[A Multipurpose Snack\|Advancements#a-multipurpose-snack]]**|---| `morefoods:accidental_alchemy`
-|![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/7c7870be-45a9-4f8b-8af3-0c699827dd7c)|**[[The Gourmand\|Advancements#the-gourmand]]**|Eat every food added by the More Foods Datapack, and probably still be hungry somehow|N/A|Consume *all* food and drink items added by the Reg's More Foods pack| `morefoods:the_gourmand`
+|![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/79abbc9a-1832-439c-8c63-f2a105dfb1b1)|[[The Gourmand\|Advancements#the-gourmand]]|Eat every consumable item added by the More Foods Datapack, and probably still be hungry somehow|[[Reg's More Foods\|Advancements#regs-more-foods]]|Consume *all* food and drink items added by the Reg's More Foods pack| `morefoods:the_gourmand`
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
