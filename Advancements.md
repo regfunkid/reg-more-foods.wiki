@@ -33,10 +33,10 @@ It will also include any Advancements that have been removed,  if there are any,
 ### Jumbo Juice
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|![jumbo juice icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/a85678fd-3dd6-471e-afa4-265810bd88df)|**Jumbo Juice**|Drink [[Golden Apple Juice\|Bottle of Golden Apple Juice]]|Extra Dietary Options|---| `morefoods:jumbo_juice`,
+|![jumbo juice icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/a85678fd-3dd6-471e-afa4-265810bd88df)|**Jumbo Juice**|Drink [[Golden Apple Juice\|Bottle of Golden Apple Juice]]|Extra Dietary Options|---| `morefoods:jumbo_juice`
 ### JUMBO Jumbo Juice
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|![JUMBO jumbo juice icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/1f565d61-4297-42f4-a165-9485b763a326)|**JUMBO Jumbo Juice**|Drink [[Enchanted Golden Apple Juice\|Bottle of Enchanted Golden Apple Juice]]|Jumbo Juice|---| `morefoods:jumbo_jumbo_juice`,
+|![JUMBO jumbo juice icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/1f565d61-4297-42f4-a165-9485b763a326)|**JUMBO Jumbo Juice**|Drink [[Enchanted Golden Apple Juice\|Bottle of Enchanted Golden Apple Juice]]|Jumbo Juice|---| `morefoods:jumbo_jumbo_juice`
 ### Locally Sourced
 Placeholder text for the Locally Sourced advancement.
