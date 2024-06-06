@@ -4,7 +4,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|3 Apples, 2 Wheat, 2 Sugar, 1 Milk Bucket, 1 Egg |![apple pie recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/3b1aa6a0-2a56-4d22-8a3a-a240142d60e3)|
+|3 Apples, 2 Wheat, 2 Sugar, <br>1 Milk Bucket, 1 Egg |![apple pie recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/3b1aa6a0-2a56-4d22-8a3a-a240142d60e3)|
 
 ### Usage
 Eating **Apple Pie** restores 8 Hunger Points (4 🍗) and 4.8 saturation.
