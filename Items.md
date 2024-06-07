@@ -1,4 +1,4 @@
-Of the items in _Reg's More Foods_, a few of them aren't directly foods. Most are [Ingredients](https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#ingredients), though.
+_Reg's More Foods_ adds numerous new items, most of which are foods. However, a few are either [Ingredients](https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#ingredients) or vanilla items which now have updated/tweaked uses.
 ### Gourmand's Digest
 The Gourmand's Digest is a cookbook that displays an in-game wiki page for players who use it.
 More information can be found on the [Gourmand's Digest wiki page](https://github.com/regfunkid/reg-more-foods/wiki/Gourmand's-Digest).
