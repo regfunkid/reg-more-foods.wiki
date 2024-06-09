@@ -1,6 +1,6 @@
 _Reg's More Foods_ has 5 types of foods. These classifications have no in-game uses, but are referenced in this Wiki as well as the in-game [Gourmand's Digest](https://github.com/regfunkid/reg-more-foods/wiki/Gourmands-Digest) Cookbook.
 ### Entrées
-**Entrées** are foods that are large enough to be considered meals on their own. Typically, eating an **Entrée** will be enough to fill a player's hunger bar (unless it's completely empty).
+**Entrées** are foods that are large enough to be considered meals on their own. Typically, eating an **Entrée** will be enough to fill 50% or more of a player's hunger bar (unless it's completely empty).
 ### Starters
 **Starters** are foods that are similar to Entrées, with the difference being that a player may need to eat a second or third **Starter** to completely top off their hunger bar. Typically eaten before or after an Entrée to ensure maximum saturation.
 ### Appetizers
