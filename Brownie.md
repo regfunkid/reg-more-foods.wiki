@@ -24,3 +24,7 @@ They can also be eaten in 0.8 seconds, compared to regular foods taking 1.6 seco
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
 |![brownie icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/e6c22a89-ddad-4e69-8fb0-805c8680145f)|Brownie|`brownie`|
+### History
+|Version|Changes|
+|:-:|-|
+|[[v1.1]]|- Added Brownies|
