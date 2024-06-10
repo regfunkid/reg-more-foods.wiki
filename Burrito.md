@@ -18,3 +18,7 @@ Eating a **Burrito** restores 12 Hunger Points (6 🍗) and 12 saturation.
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
 |![burrito icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/e4ea14ea-0b8c-4986-b0ec-0f069c68f1bf)|Burrito|`burrito`|
+### History
+|Version|Changes|
+|:-:|-|
+|[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Burritos|
