@@ -5,7 +5,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|3 Cocoa Beans, 2 Sugar, <br>1 Egg, 3 Wheat|![chocolate cake recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/18176df7-a35b-4740-b0a3-44584cf2d816)|
+|3x Cocoa Beans, 2x Sugar, <br>1x Egg, 3x Wheat|![chocolate cake recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/18176df7-a35b-4740-b0a3-44584cf2d816)|
 
 ### Usage
 Eating **Chocolate Cake** restores 2 Hunger Points (1 🍗) and 0.4 saturation.
@@ -22,3 +22,7 @@ Eating it grants a level 1 Speed status effect for 5 seconds.
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
 |![chocolate cake icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/bebad3e0-e6a0-4654-a2f7-11d8b7ef1206)|Chocolate Cake Slice|`chocolate_cake`|
+### History
+|Version|Changes|
+|:-:|-|
+|[[v1.1]]|- Added Chocolate Cake|
