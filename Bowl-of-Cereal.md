@@ -4,7 +4,7 @@
 
 |Ingredients|Recipe|
 |:-:|-|
-|5 Wheat, 1 Milk Bucket, <br>1 Bowl|![cereal recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/0aa6b106-8fb5-478b-8c4d-650141c78a49)|
+|5x Wheat, 1x Milk Bucket, <br>1x Bowl|![cereal recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/0aa6b106-8fb5-478b-8c4d-650141c78a49)|
 
 ### Usage
 Eating a **Bowl of Cereal** restores 6 Hunger Points (3 🍗) and 8 saturation.
