@@ -5,14 +5,11 @@
 
 |Ingredients|Recipe|
 |-|-|
-|3 Cocoa Beans, 2 Sugar, <br>1 Egg, 3 Wheat|![chocolate cake recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/18176df7-a35b-4740-b0a3-44584cf2d816)|
+|1x [[Powder Snow Bucket]], 1x Milk Bucket, <br>3x Wheat, 1x Cocoa Beans|![chocolate ice cream recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/3ef3cd59-a259-49a6-b41a-ab461416414c)|
 
 ### Usage
-Eating **Chocolate Cake** restores 4 Hunger Points (2 🍗) and 2 saturation.
+Eating **Chocolate Ice Cream** restores 4 Hunger Points (2 🍗) and 2 saturation.
 
-They can also be eaten in 1 second, compared to regular foods taking 1.6 seconds.
-
-Eating it grants a level 1 Speed status effect for 5 seconds.
 ### Advancements
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
@@ -21,7 +18,7 @@ Eating it grants a level 1 Speed status effect for 5 seconds.
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![chocolate cake icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/bebad3e0-e6a0-4654-a2f7-11d8b7ef1206)|Chocolate Cake Slice|`chocolate_cake`|
+|![chocolate ice cream icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/d946b763-af40-4416-a270-0f13869a540b)|Chocolate Ice Cream|`chocolate_ice_cream`|
 ### History
 |Version|Changes|
 |:-:|-|
