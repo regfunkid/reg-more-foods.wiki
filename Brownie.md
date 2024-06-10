@@ -5,7 +5,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|2 Cocoa Beans, <br>3 Wheat, 1 Sugar|![brownie recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/f4ba1b83-c34e-4160-a010-1b2a74f29a70)|
+|2x Cocoa Beans, <br>3x Wheat, 1x Sugar|![brownie recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/f4ba1b83-c34e-4160-a010-1b2a74f29a70)|
 
 ### Usage
 Eating a **Brownie** restores 2 Hunger Points (1 🍗) and 2 saturation.
