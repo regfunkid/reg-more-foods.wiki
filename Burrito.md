@@ -4,7 +4,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|6 Wheat, 1 [[Cheese]], <br>1 Mushroom Stew, 1 Cooked Meat Item|![burrito recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/a800182c-7561-457d-b0ff-0a66cf87d0b8)|
+|6x Wheat, 1x [[Cheese]], <br>1x Mushroom Stew, 1x Cooked Meat Item|![burrito recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/a800182c-7561-457d-b0ff-0a66cf87d0b8)|
 
 ### Usage
 Eating a **Burrito** restores 12 Hunger Points (6 🍗) and 12 saturation.
