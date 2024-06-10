@@ -4,7 +4,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|3 [[Cheese]], 2 Egg, 1 Sugar, <br>1 Milk Bucket, 2 Wheat |![cheesecake recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/2c9c60e9-1a3a-41f4-9a6b-4a1f03053f0a)|
+|3x [[Cheese]], 2x Egg, 1x Sugar, <br>1x Milk Bucket, 2x Wheat |![cheesecake recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/2c9c60e9-1a3a-41f4-9a6b-4a1f03053f0a)|
 
 ### Usage
 Eating **Cheesecake** restores 9 Hunger Points (4.5 🍗) and 4.5 saturation.
@@ -17,4 +17,7 @@ Eating **Cheesecake** restores 9 Hunger Points (4.5 🍗) and 4.5 saturation.
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![cheesecake icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/5da48a89-78ee-4c90-b9ba-7cc5dbceb278)|Cheesecake|`cheesecake`|
+|![cheesecake icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/5da48a89-78ee-4c90-b9ba-7cc5dbceb278)|Cheesecake|`cheesecake`|### History
+|Version|Changes|
+|:-:|-|
+|[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Cheesecake|
