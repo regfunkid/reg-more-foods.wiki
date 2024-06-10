@@ -21,3 +21,7 @@ They can also be eaten in 1 second, compared to regular foods taking 1.6 seconds
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
 |![berry cookie icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/7efbb09b-86e3-4e8d-a92d-112c58ad1c26)|Berry Cookie|`berry_cookie`|
+### History
+|Version|Changes|
+|:-:|-|
+|[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Berry Cookies|
