@@ -4,7 +4,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|2 Apples, 1 Sugar, <br>1 Glass Bottle |![apple juice recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/155fcd0a-6872-463a-a6a0-c36dba505a36)|
+|2x Apples, 1x Sugar, <br>1x Glass Bottle |![apple juice recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/155fcd0a-6872-463a-a6a0-c36dba505a36)|
 
 ### Usage
 Drinking **Apple Juice** restores 5 Hunger Points (2.5 🍗) and 1.2 saturation.
