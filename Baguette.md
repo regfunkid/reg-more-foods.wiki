@@ -4,7 +4,7 @@
 
 |Ingredients|Recipe|
 |:-:|-|
-|7 Wheat|![baguette recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/4ac42d2f-fd78-44f4-a75c-1f9e3e8635e2)|
+|7x Wheat|![baguette recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/4ac42d2f-fd78-44f4-a75c-1f9e3e8635e2)|
 
 ### Usage
 Eating a **Baguette** restores 7 Hunger Points (3.5 🍗) and 9 saturation.
