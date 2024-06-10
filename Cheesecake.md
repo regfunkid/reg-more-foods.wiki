@@ -17,7 +17,8 @@ Eating **Cheesecake** restores 9 Hunger Points (4.5 🍗) and 4.5 saturation.
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![cheesecake icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/5da48a89-78ee-4c90-b9ba-7cc5dbceb278)|Cheesecake|`cheesecake`|### History
+|![cheesecake icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/5da48a89-78ee-4c90-b9ba-7cc5dbceb278)|Cheesecake|`cheesecake`|
+### History
 |Version|Changes|
 |:-:|-|
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Cheesecake|
