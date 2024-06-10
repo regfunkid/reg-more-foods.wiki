@@ -4,7 +4,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|1 Bone, 1 Raw Chicken, 1 Carrot, <br>1 Water Bucket, 1 Bowl|![chicken noodle soup recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/34c24c58-b40d-4347-a8fb-3fe0399511d1)|
+|1x Bone, 1x Raw Chicken, 1x Carrot, <br>1x Water Bucket, 1x Bowl|![chicken noodle soup recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/34c24c58-b40d-4347-a8fb-3fe0399511d1)|
 
 ### Usage
 Eating **Chicken Noodle Soup** restores 8 Hunger Points (4 🍗) and 12 saturation.
@@ -19,3 +19,7 @@ It has a stack size of 6, much less than other foods which have 64.
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
 |![chicken noodle soup icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/157ea130-2dfd-4e33-8168-d6d1cc1e62a7)|Chicken Noodle Soup|`chicken_soup`|
+### History
+|Version|Changes|
+|:-:|-|
+|[[v1.1]]|- Added Chicken Noodle Soup|
