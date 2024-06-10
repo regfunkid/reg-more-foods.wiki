@@ -21,6 +21,6 @@ Eating **Chocolate Ice Cream** restores 4 Hunger Points (2 🍗) and 2 saturatio
 |![chocolate ice cream icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/d946b763-af40-4416-a270-0f13869a540b)|Chocolate Ice Cream|`chocolate_ice_cream`|
 ### History
 |Version|Changes|
-|:----:|-|
+|:-:|-|
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Chocolate Ice Cream|
 |[[v1.1]]|- Renamed item from "Chocolate Ice Cream" to "Chocolate Ice Cream"<br>- Changed the texture for Chocolate Ice Cream, as well as its food and saturation values slightly<br>- Reworked the way Chocolate Ice Cream works as an item. Versions of it from previous updates have been depreciated and will appear as a broken texture|
