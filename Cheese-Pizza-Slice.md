@@ -4,7 +4,7 @@
 
 |Ingredients|Recipe|
 |:-:|-|
-|3 [[Cheese]], 3 [[Tomato Soup]], <br>2 Wheat, 1 Egg|![cheese pizza slice recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/b9bc7028-7098-40e3-a4f0-f0eb7dd38838)|
+|3x [[Cheese]], 3x [[Tomato Soup]], <br>2x Wheat, 1x Egg|![cheese pizza slice recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/b9bc7028-7098-40e3-a4f0-f0eb7dd38838)|
 
 ### Usage
 Eating a **Cheese Pizza Slice** restores 7 Hunger Points (3.5 🍗) and 12 saturation.
@@ -19,3 +19,7 @@ It takes 2 seconds to eat, longer than most foods which take 1.6 seconds.
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
 |![cheese pizza slice icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/7e7a9324-9213-4b25-a6d0-6897f0fb832e)|Cheese Pizza Slice|`cheese_pizza`|
+### History
+|Version|Changes|
+|:-:|-|
+|[[v1.0]]|- Added Cheese Pizza Slices|
