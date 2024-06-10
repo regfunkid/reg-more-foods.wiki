@@ -6,7 +6,7 @@ They are a cheaper, lighter version of [[Apple Pie]] that require less ingredien
 
 |Ingredients|Recipe|
 |-|-|
-|1 Apple, 1 Wheat, 1 Sugar, 1 Egg |![apple pie slice recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/9a2d8f3e-ce25-46c4-921a-3d927542a202)|
+|1x Apple, 1x Wheat, 1x Sugar, 1x Egg |![apple pie slice recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/9a2d8f3e-ce25-46c4-921a-3d927542a202)|
 
 ### Usage
 Eating an **Apple Pie Slice** restores 2 Hunger Points (1 🍗) and 1.2 saturation.
