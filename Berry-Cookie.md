@@ -5,7 +5,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|2 Wheat, 1 Sweet Berries |![berry cookie recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/d9022dbb-90b4-4372-9b3e-d86b217eefe2)|
+|2x Wheat, 1x Sweet Berries |![berry cookie recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/d9022dbb-90b4-4372-9b3e-d86b217eefe2)|
 
 ### Usage
 Eating a **Berry Cookie** restores 2 Hunger Points (1 🍗) and 0.4 saturation.
