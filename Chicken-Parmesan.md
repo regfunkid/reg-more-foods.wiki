@@ -17,9 +17,6 @@ It has a stack size of 6, much less than other foods which have 64.
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/79abbc9a-1832-439c-8c63-f2a105dfb1b1)|[[The Gourmand\|Advancements#the-gourmand]]|Eat every consumable item added by the More Foods Datapack, and probably still be hungry somehow|[[Reg's More Foods\|Advancements#regs-more-foods]]|Consume *all* food and drink items added by the Reg's More Foods pack| `rmf:the_gourmand`
-### Fun Facts
-* Chicken Parmesan is actually the reason why each page on this wiki includes a History section
-  * Its texture is so bad that I felt it necessary to include the section to note down what version the texture was updated in, because I can't look at it and say "yep that is a finished item and texture that I am content with keeping exactly the way it is"
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
@@ -28,3 +25,6 @@ It has a stack size of 6, much less than other foods which have 64.
 |Version|Changes|
 |:-:|-|
 |[[v1.1]]|- Added Chicken Parmesan|
+> [!NOTE]
+> * Chicken Parmesan is actually the reason why each page on this wiki includes a History section
+>   * Its texture is so bad that I felt it necessary to include the section to note down what version the texture was updated in, because I can't look at it and say "yep that is a finished item and texture that I am content with keeping exactly the way it is"
