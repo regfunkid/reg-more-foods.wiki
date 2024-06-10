@@ -24,5 +24,5 @@ It also grants a level 1 Absorption status effect for 1 minutes and 60 seconds.
 ### History
 |Version|Changes|
 |:-:|-|
-|[[v1.0\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Apple Juice|
+|[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Apple Juice|
 |[[v1.1]]|- Renamed Apple Juice to "Bottle of Apple Juice"<br>- Tweaked the Apple Juice recipe to be shaped instead of shapeless|
