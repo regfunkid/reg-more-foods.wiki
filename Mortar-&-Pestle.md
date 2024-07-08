@@ -4,7 +4,7 @@ The **Mortar & Pestle** is an item that is used, in conjunction with the [[Shake
 |:-:|
 |![mortar and pestle](https://github.com/regfunkid/reg-more-foods/assets/51795854/c0759321-7a74-47fc-9e37-2a8c980e4b63)|
 |Rarity Color: Common|
-|Renewable: No|
+|Unbreakable: Yes|
 |Stackable: No|
 ### Obtaining
 #### Crafting
