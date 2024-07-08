@@ -1,6 +1,14 @@
 **Apple Pie Slices** are an [[appetizer|Food-Classifications#appetizers]] that can be consumed for a small amount of nutrition and saturation. <br>It was added in [[Version 1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]].
 
 They are a cheaper, lighter version of [[Apple Pie]] that require less ingredients to craft, but conversely restore less hunger and saturation.
+### Overview
+|Apple Pie Slice|
+|:-:|
+|![apple pie slice](https://github.com/regfunkid/reg-more-foods/assets/51795854/0ef7aff3-7068-4e0d-b0ff-48107460e956)|
+|Rarity Color: Common|
+|Nutrition: 2 (1 🍗)|
+|Saturation: 1.2|
+|Stackable: Yes (64)|
 ### Obtaining
 #### Crafting
 
@@ -16,7 +24,7 @@ They can also be eaten in 1 second, compared to regular foods taking 1.6 seconds
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/79abbc9a-1832-439c-8c63-f2a105dfb1b1)|[[The Gourmand\|Advancements#the-gourmand]]|Eat every consumable item added by the More Foods Datapack, and probably still be hungry somehow|[[Reg's More Foods\|Advancements#regs-more-foods]]|Consume *all* food and drink items added by the Reg's More Foods pack| `rmf:the_gourmand`
+|![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/79abbc9a-1832-439c-8c63-f2a105dfb1b1)|[[The Gourmand\|Advancements#the-gourmand]]|Eat every consumable item added by Reg's More Foods, and probably still be hungry somehow|[[Reg's More Foods\|Advancements#regs-more-foods]]|Consume *all* food and drink items added by Reg's More Foods| `rmf:the_gourmand`
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
