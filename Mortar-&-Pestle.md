@@ -17,7 +17,7 @@ The **Mortar & Pestle** is an item that is used, in conjunction with the [[Shake
 To use the **Mortar & Pestle**, hold it in your offhand, and put the item you wish to grind up in your mainhand. Then, hold crouch.
 
 After a short delay, it will be grinded and converted into a new item, and a grinding sound effect will be played. The **Mortar & Pestle** takes no durability damage from this action.
-<br>Due to the way the item functions, only one item can be ground up at a time. This process can be sped up using the `setGrindingSpeed` setting in the config book.
+<br>Due to the way the item functions, only one item can be ground up at a time. This process can be sped up using the `Set Grinding Speed` setting in the config book.
 
 The resulting ground up items can then be placed into the [[Shaker Cup]] via the same process. The mashed items by themselves do not serve any other purpose, and cannot be eaten.
 <br>The only exception to this are the [[Mashed Berries]], which can be used to create different [[Berry Jams]], which are foods.
