@@ -1,4 +1,4 @@
-The **Mortar & Pestle** is an item that is used, in conjunction with the [[Shaker Cup]], to create various drinks. <br>It was added in [[Version 1.2|https://github.com/regfunkid/reg-more-foods/wiki/v1.2]].
+The **Mortar & Pestle** is an item that is used to crush or mash up various foods for recipes. <br>It was added in [[Version 1.2|https://github.com/regfunkid/reg-more-foods/wiki/v1.2]].
 ### Overview
 |Mortar & Pestle|
 |:-:|
@@ -17,14 +17,25 @@ The **Mortar & Pestle** is an item that is used, in conjunction with the [[Shake
 To use the **Mortar & Pestle**, hold it in your offhand, and put the item you wish to grind up in your mainhand. Then, hold crouch.
 
 After a short delay, it will be grinded and converted into a new item, and a grinding sound effect will be played. The **Mortar & Pestle** takes no durability damage from this action.
-<br>Due to the way the item functions, only one item can be ground up at a time. This process can be sped up using the `Set Grinding Speed` setting in the config book.
+<br>Due to the way the item functions, only one item can be ground up at a time. However, this process can be sped up using the `Set Grinding Speed` setting in the config book.
+> [!NOTE]
+> The `Set Grinding Speed` setting in the config book has 3 values, and each value is written as "in ticks", meaning the grinding process will take *that many ticks* to run.
+> For example, selecting [10] for the setting will mean the **Mortar & Pestle** will take 10 ticks (1/2 a second) to grind 1 item.
 
 The resulting ground up items can then be placed into the [[Shaker Cup]] via the same process. The mashed items by themselves do not serve any other purpose, and cannot be eaten.
-<br>The only exception to this are the [[Mashed Berries]], which can be used to create different [[Berry Jams]], which are foods.
+<br>A list of all grindable items and their recipes can be found on the [[Grindable Items]] page.
+
+### Advancements
+
+|Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
+|:-:|:-:|:-:|:-:|:-:|:-:|
+|![wake up and grind icon](https://github.com/user-attachments/assets/2034fe79-1790-4238-aacf-e18ab9468d1d)|[[Wake Up and Grind\|Advancements#wake-up-and-grind]]|Obtain a **Mortar & Pestle**|[Extra Dietary Options](https://github.com/regfunkid/reg-more-foods/wiki/Advancements#extra-dietary-options)|--| `rmf:wake_up_grinding`
+
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
 |![mortar and pestle icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/222418c2-a2fa-4afc-8ecf-afa9bcad83a4)|Mortar & Pestle|`mortar_and_pestle`|
+
 ### History
 |Version|Changes|
 |:-:|-|
