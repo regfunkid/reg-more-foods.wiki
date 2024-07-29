@@ -1,5 +1,5 @@
-## Summary
-The More Foods Datapack uses the new Components added to Minecraft 1.20.5 to add new foods to the game! Currently, there are over 80 new food options, as well as Advancements to look for. New recipes can be discovered as you find new ingredients, so keep an eye on your Recipe Book!
+## Welcome to the Reg's More Foods Wiki!
+This data pack uses the new Components added to Minecraft 1.20.5 to add new foods to the game! Currently, there are over 80 new food options, as well as Advancements to look for. New recipes can be discovered as you find new ingredients, so keep an eye on your Recipe Book!
 
 This wiki will contain all the foods in the most recent update of the pack, as well as useful information like their Nutrition and Saturation values, as well as where you can find them or how you can craft them.
 
