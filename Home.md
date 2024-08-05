@@ -3,7 +3,11 @@ This data pack uses the new Components added to Minecraft 1.20.5 to add new food
 
 This wiki will contain all the foods in the most recent update of the pack, as well as useful information like their Nutrition and Saturation values, as well as where you can find them or how you can craft them.
 
-If there is any particular food or item you're looking for, you can look it up using the "Find a Page..." area of the sidebar on the right of the wiki!
+If there is any particular food or item you're looking for, you can look it up using the "Find a Page..." box.
+
+Some pages may not be finished by the time you are reading this--if a page isn't available that you'd like to read, send me a message:
+* [Send Me a Twitter Message](https://twitter.com/regfunkid)
+* [Send Me a Discord Message](https://discord.gg/PDhtgHX)
 ### Install Instructions
 You can go to [this page](https://modrinth.com/datapack/reg-more-foods/versions), which will take you directly to the downloads. Downloading a version is as easy as a clicking a single button!
 
