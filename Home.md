@@ -13,6 +13,9 @@ You can go to [this page](https://modrinth.com/datapack/reg-more-foods/versions)
 
 You can also find Reg's More Foods on [Planet Minecraft](https://www.planetminecraft.com/data-pack/reg-s-more-foods-datapack/) as well, however it will only have the most recent version (unlike Modrinth which has every version).
 
+> [!NOTE]
+> If this is your first time installing a data pack, you can use [this page on the Minecraft Wiki](https://minecraft.wiki/w/Tutorials/Installing_a_data_pack) for help. For installing a resource pack, you can use [this page on the wiki](https://minecraft.wiki/w/Tutorials/Loading_a_resource_pack) instead.
+
 ### How to Navigate the Wiki
 To find a particular item or page, simply use the "Find a Page..." field on the right and type in what you're looking for.
 If the nothing comes up, the page doesn't exist. If that's the case, it's likely because i'm still working on adding said page. Send me a message to [my twitter page](https://twitter.com/regfunkid) or my DMs and let me know so I can hurry up. My discord server also works for letting me know.
