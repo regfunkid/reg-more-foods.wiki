@@ -4,7 +4,7 @@
 
 |Ingredients|Recipe|
 |:-:|-|
-|3x [[Cheese]], 3x [[Tomato Soup]], <br>2x Wheat, 1x Egg|![cheese pizza slice recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/b9bc7028-7098-40e3-a4f0-f0eb7dd38838)|
+|3x [[Cheese]], 3x [[Tomato Sauce]], <br>2x Wheat, 1x Egg|![cheese pizza slice recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/b9bc7028-7098-40e3-a4f0-f0eb7dd38838)|
 
 ### Usage
 Eating a **Cheese Pizza Slice** restores 7 Hunger Points (3.5 🍗) and 12 saturation.
