@@ -1,1 +1,0 @@
-Placeholder text for the Tomato Soup item.
