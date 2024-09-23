@@ -16,7 +16,7 @@ The **Mortar & Pestle** is an item that is used to crush or mash up various food
 ### Usage
 To use the **Mortar & Pestle**, hold it in your offhand, and put the item you wish to grind up in your mainhand. Then, hold crouch.
 
-After a short delay, it will be grinded and converted into a new item, and a grinding sound effect will be played. The **Mortar & Pestle** takes no damage from this action, and can be used infinately.
+After a short delay, it will be grinded and converted into a new item, and a grinding sound effect will be played. The **Mortar & Pestle** takes no damage from this action, and can be used infinitely.
 <br>Due to the way the item functions, only one item can be ground up at a time. However, this process can be sped up using the `Set Grinding Speed` setting in the config book.
 > [!NOTE]
 > The `Set Grinding Speed` setting in the config book has 3 values, and each value is written as "in ticks", meaning the grinding process will take *that many ticks* to run.
