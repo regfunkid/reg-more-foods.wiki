@@ -21,8 +21,6 @@ Cheese can be obtained from using a Sponge or End Stone in a Stonecutter.
 |1x End Stone|![cheese recipe (end stone)](https://github.com/user-attachments/assets/89d93b70-4fb8-4ca7-b089-ebe8a2f2724b)|
 
 #### Loot
-As of Update v1.2, Cheese can also be found in Desert Temples, and Trial Chamber Spawners.
-
 APR, or "Amount Per Roll", refers to how many of the item can be obtained per slot of the container rolled.
 
 "Weight" refers to the chance of that particular item being chosen for a roll. Higher weights mean higher chances of being chosen instead of other items in that loot table, with Minecraft's calculation being `(Item Weight)÷(Total Weight of All Entries)`.
