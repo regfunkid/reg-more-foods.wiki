@@ -7,7 +7,7 @@
 |:-:|
 |![cheese](https://github.com/user-attachments/assets/b6385a7d-3bb2-4788-9135-155ce68ba70c)|
 |Rarity Color: Common|
-|Nutrition: 4 (2 🍗)|
+|Nutrition: 4 (2x 🍗)|
 |Saturation: 3.6|
 |Stackable: Yes (64)|
 
