@@ -23,7 +23,25 @@ After a short delay, it will be grinded and converted into a new item, and a gri
 > For example, selecting [10] for the setting will mean the **Mortar & Pestle** will take 10 ticks (1/2 a second) to grind 1 item.
 
 The resulting ground up items can then be placed into the [[Shaker Cup]] via the same process. The mashed items by themselves do not serve any other purpose, and cannot be eaten.
-<br>A list of all grindable items and their recipes can be found on the [[Grindable Items]] page.
+
+#### Grindable Items
+The following items can be used in the **Mortar & Pestle** to craft a new item.
+
+|Item|Result|
+|:-:|:-:|
+|Melon Slice|[[Melon Mash]]|
+|Sweet Berries|[[Sweet Berry Mash]]|
+|Glow Berries|[[Glow Berry Mash]]|
+|[[Banana]]|[[Banana Mash]]|
+|[[Coconut]]|[[Coconut Chunk]]|
+|[[Coconut Chunk]]|[[Coconut Mash]]|
+|[[Mango]]|[[Mango Mash]]|
+|[[Peach]]|[[Peach Mash]]|
+|[[Strawberry]]|[[Strawberry Mash]]|
+|[[Blueberry]]|[[Blueberry Mash]]|
+|[[Raspberry]]|[[Raspberry Mash]]|
+|[[Blackberry]]|[[Blackberry Mash]]|
+|Sugar Cane|2x Sugar|
 
 ### Advancements
 
@@ -34,7 +52,7 @@ The resulting ground up items can then be placed into the [[Shaker Cup]] via the
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![mortar and pestle icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/222418c2-a2fa-4afc-8ecf-afa9bcad83a4)|Mortar & Pestle|`mortar_and_pestle`|
+|![mortar and pestle icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/222418c2-a2fa-4afc-8ecf-afa9bcad83a4)|Mortar & Pestle|`rmf:mortar_and_pestle`|
 
 ### History
 |Version|Changes|
