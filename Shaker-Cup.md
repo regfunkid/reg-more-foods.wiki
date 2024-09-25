@@ -53,7 +53,7 @@ Listed below is the order in which specific items must be inserted to create new
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![shaker cup icon](https://github.com/user-attachments/assets/2f0bbde2-fcbf-4ff5-b8d1-e6f7916aed7b)|Shaker Cup|`shaker_cup`|
+|![shaker cup icon](https://github.com/user-attachments/assets/2f0bbde2-fcbf-4ff5-b8d1-e6f7916aed7b)|Shaker Cup|`rmf:shaker_cup`|
 
 ### History
 |Version|Changes|
