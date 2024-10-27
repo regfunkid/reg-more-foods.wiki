@@ -26,8 +26,9 @@ It takes 2.5 seconds to eat, longer than most foods which take 1.6 seconds.
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![baguette icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/fce9700b-7a8a-4e2d-b103-bd11fbdfdd58)|Baguette|`baguette`|
+|![baguette icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/fce9700b-7a8a-4e2d-b103-bd11fbdfdd58)|Baguette|`rmf:baguette`|
 ### History
 |Version|Changes|
 |:-:|-|
 |[[v1.1]]|- Added Baguettes|
+|[[v1.2]]|- The Item ID of Baguettes is now `rmf:baguette` (from `baguette`)|
