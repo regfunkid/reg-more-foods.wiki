@@ -13,7 +13,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|2x Apples, 1x Sugar, <br>1x Glass Bottle |![apple juice recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/155fcd0a-6872-463a-a6a0-c36dba505a36)|
+|1x Apples, 1x Sugar, <br>1x Glass Bottle |![apple juice recipe](https://github.com/user-attachments/assets/14c9a4b1-982c-4341-a42e-94389526d58a)|
 
 ### Usage
 Drinking **Apple Juice** restores 5 Hunger Points (2.5 🍗) and 1.2 saturation.
@@ -29,9 +29,10 @@ It also grants a level 1 Absorption status effect for 1 minutes and 60 seconds.
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![apple juice icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/c1b07263-2f47-4825-917c-16688b3568dd)|Apple Juice|`apple_juice`|
+|![apple juice icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/c1b07263-2f47-4825-917c-16688b3568dd)|Apple Juice|`rmf:apple_juice`|
 ### History
 |Version|Changes|
 |:-:|-|
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Apple Juice|
 |[[v1.1]]|- Renamed Apple Juice to "Bottle of Apple Juice"<br>- Tweaked the Apple Juice recipe to be shaped instead of shapeless|
+|[[v1.2]]|- Tweaked Apple Juice to be shapeless again|
