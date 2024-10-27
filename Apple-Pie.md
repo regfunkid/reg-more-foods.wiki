@@ -25,7 +25,7 @@ Eating **Apple Pie** restores 8 Hunger Points (4 🍗) and 4.8 saturation.
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![apple pie icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/0ea2d289-dea3-4117-baf3-b393d5026c15)|Apple Pie|`apple_pie`|
+|![apple pie icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/0ea2d289-dea3-4117-baf3-b393d5026c15)|Apple Pie|`rmf:apple_pie`|
 ### History
 |Version|Changes|
 |:-:|-|
