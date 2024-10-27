@@ -14,7 +14,7 @@ They are a cheaper, lighter version of [[Apple Pie]] that require less ingredien
 
 |Ingredients|Recipe|
 |-|-|
-|1x Apple, 1x Wheat, 1x Sugar, 1x Egg |![apple pie slice recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/9a2d8f3e-ce25-46c4-921a-3d927542a202)|
+|1x Apple, 1x Wheat, 1x Sugar, 1x Egg |![apple pie slice recipe](https://github.com/user-attachments/assets/5af5341f-d135-4998-9bc0-3953afa65c15)|
 
 ### Usage
 Eating an **Apple Pie Slice** restores 2 Hunger Points (1 🍗) and 1.2 saturation.
@@ -28,9 +28,10 @@ They can also be eaten in 1 second, compared to regular foods taking 1.6 seconds
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![apple pie slice icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/ca53b544-e2b3-4a6b-91a2-6d3707acb268)|Apple Pie Slice|`apple_pie_slice`|
+|![apple pie slice icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/ca53b544-e2b3-4a6b-91a2-6d3707acb268)|Apple Pie Slice|`rmf:apple_pie_slice`|
 ### History
 |Version|Changes|
 |:-:|-|
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Apple Pie Slices|
 |[[v1.1]]|- Updated the Apple Pie Slice textures<br>- Grouped Apple Pies and Apple Pie Slices together in the Recipe Book|
+|[[v1.2]]|- Tweaked the Apple Pie Slice recipe to be shapeless|
