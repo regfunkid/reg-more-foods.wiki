@@ -41,6 +41,11 @@ It will also include any Advancements that have been removed,  if there are any,
 ### Locally Sourced
 Placeholder text for the Locally Sourced advancement.
 
+### Removed Advancements
+|Version|Advancement|Reason|
+|:-:|:-:|:-:|
+|[[v1.0-beta\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90beta]]|10,000 Calorie Meal|Undocumented, but likely because a following update re-added it in a better way|
+
 ## History
 |Version|Changes|
 |:-:|-|
