@@ -1,7 +1,7 @@
 _Reg's More Foods_ has 6 types of foods: Entrées, Starters, Appetizers, Sides, Drinks, and Ingredients. <br>These classifications have no in-game uses, but are referenced on this Wiki as well as in the in-game [Gourmand's Digest](https://github.com/regfunkid/reg-more-foods/wiki/Gourmands-Digest) Cookbook.
 > [!NOTE]
 > Minecraft divides the Hunger system into two parts: Hunger Points (also known as Nutrition), and a hidden value called Saturation (which is what grants healing from eating food). Both are made up of 20 "points", with 2 points being 1 full "bar". <br>The visual for a full Hunger Bar on this Wiki is shown as the "🍗" emoji. If a food is shown as having 5 🍗, that means it restores 5 Hunger Bars/10 Nutrition.
-### Entrées (5+ 🍗/ 10 Nutrition)
+### Entrées (5+ 🍗/ +10 Nutrition)
 **Entrées** are foods that are large enough to be considered meals on their own. Typically, eating an **Entrée** will be enough to fill 50% or more of a player's hunger bar from empty, but won't provide much in the way of Saturation. <br>Consuming an **Entrée** is normally slower than other foods.
 
 ### Starters (4.5-3.5 🍗/ 9-7 Nutrition)
