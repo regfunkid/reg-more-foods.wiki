@@ -1,7 +1,12 @@
 # Quick Menu
 ## Foods
 ### Entrées
-*
+* [[Beef Burger]]
+* [[Chicken Burger]]
+* [[Cheeseburger]]
+* [[Impossible Burger]]
+* [[Farmer's Delight Burger]]
+* [[Fillet Burger]]
 ### Starters
 *
 ### Appetizers
