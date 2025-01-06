@@ -1,8 +1,29 @@
 # Quick Menu
-### Foods
-
-### Advancements
-
-### Changelogs
-
-#### Creating Add-ons!
+## Foods
+### Entrées
+*
+### Starters
+*
+### Appetizers
+*
+### Sides
+*
+### Drinks
+* [[Apple Juice]]
+### Ingredients
+*
+### Misc
+*
+## Advancements
+*
+## Changelogs
+* [[v1.2.1]] <-- Current Version!
+* [[v1.2]]
+* [[v1.1.1]]
+* [[v1.1 (The Gourmand Update)|v1.1]]
+* [[v1.0 (Release)|v1.0]]
+* [[v1.2-beta|https://github.com/regfunkid/reg-more-foods/wiki/v1.2%E2%80%90beta]]
+* [[v1.1-beta|https://github.com/regfunkid/reg-more-foods/wiki/v1.1%E2%80%90beta]]
+* [[v1.0-beta|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90beta]]
+* [[v1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]
+### Creating Add-ons!
