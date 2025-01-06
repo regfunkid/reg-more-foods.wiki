@@ -1,22 +1,22 @@
 # Quick Menu
-## Foods
-### Entrées
+### Foods
+#### Entrées
 *
-### Starters
+#### Starters
 *
-### Appetizers
+#### Appetizers
 *
-### Sides
+#### Sides
 *
-### Drinks
+#### Drinks
 * [[Apple Juice]]
-### Ingredients
+#### Ingredients
 *
-### Misc
+#### Misc
 *
-## Advancements
+### Advancements
 *
-## Changelogs
+### Changelogs
 * [[v1.2.1]] <-- Current Version!
 * [[v1.2]]
 * [[v1.1.1]]
