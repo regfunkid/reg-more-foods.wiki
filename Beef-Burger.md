@@ -26,7 +26,7 @@ Eating a **Beef Burger** restores 10 Hunger Points (5 🍗) and 8 Saturation.
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![beef burger icon](https://github.com/user-attachments/assets/f329fe96-c711-4361-b2ca-fa014365218d)|Beef Burger|`rmf:beef_burger`|
+|![Beef Burger (small icon)](https://github.com/user-attachments/assets/f1f7a007-343c-44c6-82cd-95ea51460f8f)|Beef Burger|`rmf:beef_burger`|
 ### History
 |Version|Changes|
 |:-:|-|
