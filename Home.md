@@ -1,11 +1,11 @@
 ## Welcome to the Reg's More Foods Wiki!
-This data pack uses the new Components added to Minecraft 1.20.5 to add new foods to the game! Currently, there are over 100 new food options, as well as a couple Advancements to look for. New recipes can be discovered as you find new ingredients, so keep an eye on your Recipe Book!
+This data pack uses the new Components added to Minecraft 1.20.5 to add new foods to the game! Currently, there are over 130 new food options, as well as a couple Advancements to look for. New recipes can be discovered as you find new ingredients, so keep an eye on your Recipe Book!
 
 This wiki will contain all the foods in the most recent update of the pack, as well as useful information like their Nutrition and Saturation values, as well as where you can find them or how you can craft them.
 
-If there is any particular food or item you're looking for, you can look it up using the "Find a Page..." box. <br>If you're new to _Reg's More Foods_ or this Wiki, you should get started on [[This Page|Food Classifications]] to understand how the foods work. From there, you can look up whatever you want!
+If there is any particular food or item you're looking for, you should be able to find it by using the Quick Menu. If it's not there, you can directly find a page by using the dropdown menu and typing in what you want. <br>If you're new to _Reg's More Foods_ or this Wiki, you should get started on [[This Page|Food Classifications]] to understand how the foods work. From there, you can look up whatever you want!
 
-Some pages may not be finished by the time you are reading this--if a page isn't available and you want to read it, send me a message:
+I'm the only person working on this project, so between working a full time job and having a life outside the internet, the wiki will be slow to update. Some pages may not be finished by the time you are reading this--if a page isn't available and you want to read it, send me a message:
 * [Send Me a Twitter Message](https://twitter.com/regfunkid)
 * [Send Me a Discord Message](https://discord.gg/PDhtgHX)
 
