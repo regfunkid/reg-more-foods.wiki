@@ -13,7 +13,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|2x Bread, 1x Leaves/Carrot/Dried Kelp, <br>1x [[Tomato]], 2x Tofu, 1x [[Cheese]] |![impossible_burger](https://github.com/user-attachments/assets/7aff30fc-b101-4599-955e-454e1b28761e)|
+|2x Bread, 1x Leaves/Carrot/Dried Kelp, <br>1x [[Tomato]], 2x Tofu |![impossible_burger](https://github.com/user-attachments/assets/7aff30fc-b101-4599-955e-454e1b28761e)|
 
 ### Usage
 Eating a **Impossible Burger** restores 10 Hunger Points (5 🍗) and 8 Saturation.
