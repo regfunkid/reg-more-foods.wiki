@@ -18,3 +18,5 @@ An **Appetizer** is, in the interests of this pack, a snack or dessert. **Appeti
 
 ### Ingredients (🍅)
 If the food can be used to make other foods, it's an **Ingredient**. Typically shares attributes with Sides, so if a food seems like a Side but is used to make another food (even if it's only 1 recipe), it's an **Ingredient**.
+
+**Ingredients** share the trait of having tiny or miniscule amounts of nutrition/saturation, essentially making them terrible foods on their own. Unless you're starving, you're better off using an **Ingredient** to cook with.
