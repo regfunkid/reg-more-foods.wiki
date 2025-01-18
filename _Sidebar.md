@@ -7,6 +7,7 @@
 * [[Impossible Burger]]
 * [[Farmer's Delight Burger]]
 * [[Fillet Burger]]
+* [[Cheesecake]]
 ### Starters
 *
 ### Appetizers
@@ -16,7 +17,8 @@
 ### Drinks
 * [[Apple Juice]]
 ### Ingredients
-*
+* [[Cheese]]
+* [[Tomato]]
 ### Misc
 *
 ## Advancements
