@@ -7,6 +7,9 @@
 * [[Impossible Burger]]
 * [[Farmer's Delight Burger]]
 * [[Fillet Burger]]
+* [[Burrito]]
+* [[Grilled Cheese Sandwich]]
+* [[Veggie Burrito]]
 * [[Cheesecake]]
 ### Starters
 *
