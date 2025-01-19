@@ -1,14 +1,25 @@
-**Burritos** are an [[entrée|Food-Classifications#entrees]] that can be consumed for a large amount of nutrition and saturation. <br>They were added in [[Version 1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]].
+**Burritos** are an [[entrée|Food-Classifications#entrées]] that can be consumed for a large amount of nutrition and saturation. <br>They were added in [[Version 1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]].
+### Overview
+|Burrito|
+|:-:|
+|![Burrito (big icon)](https://github.com/user-attachments/assets/b21e76b0-fa8c-4289-bc25-00aebcfa1cd4)|
+|Rarity Color: Common|
+|Nutrition: 12 (6 🍗)|
+|Saturation: 12|
+|Use Time: 2.4 Seconds|
+|Stackable: Yes (64)|
+
 ### Obtaining
 #### Crafting
 
 |Ingredients|Recipe|
 |-|-|
-|6x Wheat, 1x [[Cheese]], <br>1x Mushroom Stew, 1x Cooked Meat Item|![burrito recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/a800182c-7561-457d-b0ff-0a66cf87d0b8)|
+|6x Wheat, 1x [[Cheese]], <br>1x Mushroom Stew, 1x Cooked Meat Item|![burrito](https://github.com/user-attachments/assets/375e0c57-9c21-4845-9acc-99c047daf0e4)|
 
 ### Usage
-Eating a **Burrito** restores 12 Hunger Points (6 🍗) and 12 saturation.
+Eating a **Burrito** restores 12 Hunger Points (6 🍗) and 12 Saturation.
 
+It takes 2.4 seconds to fully consume the item.
 ### Advancements
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
@@ -17,8 +28,9 @@ Eating a **Burrito** restores 12 Hunger Points (6 🍗) and 12 saturation.
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![burrito icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/e4ea14ea-0b8c-4986-b0ec-0f069c68f1bf)|Burrito|`burrito`|
+|![Burrito (small icon)](https://github.com/user-attachments/assets/eaabe1d0-c8e2-43c7-91c5-0b66e2192a3a)|Burrito|`rmf:burrito`|
 ### History
 |Version|Changes|
 |:-:|-|
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Burritos|
+|[[v1.2]]|- The Burrito recipe(s) now output 1 Burrito instead of 3|
