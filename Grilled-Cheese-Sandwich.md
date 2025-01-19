@@ -1,13 +1,25 @@
-**Grilled Cheese Sandwiches** are a [[starter|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#starters]] that can be consumed for a large amount of nutrition and a medium amount of saturation. <br>They were added in [[Version 1.1|https://github.com/regfunkid/reg-more-foods/wiki/v1.1]].
+**Grilled Cheese Sandwiches** are a [[starter|Food-Classifications#starters]] that can be consumed for a large amount of nutrition and a medium amount of saturation. <br>They were added in [[Version 1.1|v1.1]].
+### Overview
+|Grilled Cheese Sandwich|
+|:-:|
+|![Grilled Cheese Sandwich (big icon)](https://github.com/user-attachments/assets/9402b085-6fbd-43ec-88f9-759c44674dc2)|
+|Rarity Color: Common|
+|Nutrition: 12 (6 🍗)|
+|Saturation: 9|
+|Use Time: 2.2 Seconds|
+|Stackable: Yes (64)|
+
 ### Obtaining
 #### Crafting
 
 |Ingredients|Recipe|
 |:-:|-|
-|1 [[Cheese]], 2 Bread, 1 Egg|![grilled cheese sandwich recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/bea81dc4-10c5-4387-a983-3a31cfe2c521)|
+|1x [[Cheese]], 2x Bread, 1x Egg|![grilled cheese sandwich recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/bea81dc4-10c5-4387-a983-3a31cfe2c521)|
 
 ### Usage
-Eating a **Grilled Cheese Sandwich** restores 12 Hunger Points (6 🍗) and 9 saturation.
+Eating a **Grilled Cheese Sandwich** restores 12 Hunger Points (6 🍗) and 9 Saturation.
+
+It takes 2.2 seconds to fully consume this item.
 ### Advancements
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
@@ -16,4 +28,4 @@ Eating a **Grilled Cheese Sandwich** restores 12 Hunger Points (6 🍗) and 9 sa
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![grilled cheese sandwich icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/48194f06-dbc7-4b23-b2d6-658087d292b4)|Grilled Cheese Sandwich|`cheese_sandwich`|
+|![Grilled Cheese Sandwich (small icon)](https://github.com/user-attachments/assets/d0d69428-cf66-481e-89ec-e137a2b1a1ca)|Grilled Cheese Sandwich|`rmf:cheese_sandwich`|
