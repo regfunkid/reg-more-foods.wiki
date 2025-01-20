@@ -2,15 +2,16 @@
 ## Foods
 ### Entrées
 * [[Beef Burger]]
-* [[Chicken Burger]]
+* [[Burrito]]
 * [[Cheeseburger]]
-* [[Impossible Burger]]
+* [[Cheesecake]]
+* [[Chicken Burger]]
 * [[Farmer's Delight Burger]]
 * [[Fillet Burger]]
-* [[Burrito]]
 * [[Grilled Cheese Sandwich]]
+* [[Impossible Burger]]
+* [[MCT Sandwich]]
 * [[Veggie Burrito]]
-* [[Cheesecake]]
 ### Starters
 *
 ### Appetizers
