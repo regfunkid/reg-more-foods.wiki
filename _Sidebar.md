@@ -8,6 +8,7 @@
 * [[Chicken Burger]]
 * [[Farmer's Delight Burger]]
 * [[Fillet Burger]]
+* [[Fish & Chips]]
 * [[Grilled Cheese Sandwich]]
 * [[Impossible Burger]]
 * [[MCT Sandwich]]
@@ -23,6 +24,7 @@
 ### Ingredients
 * [[Cheese]]
 * [[Tomato]]
+* [[Assorted Seasoning]]
 ### Misc
 *
 ## Advancements
