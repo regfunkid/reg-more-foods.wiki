@@ -15,6 +15,8 @@
 * [[Veggie Burrito]]
 * [[Frosted Pumpkin Pie]]
 * [[Hot Dog]]
+* [[Kabob]]
+* [[Meaty Pizza Slice]]
 ### Starters
 * [[Veggie Dog]]
 ### Appetizers
