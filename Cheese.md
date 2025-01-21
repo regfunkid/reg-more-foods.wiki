@@ -1,19 +1,22 @@
->[!WARNING]
->*"Aw, I was eating that..."*<br>This page hasn't been finished yet! If it looks weird, that's because it's not done!!!
-
 **Cheese** is a [[ingredient|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#ingredients]] that can be consumed for a small amount of nutrition and saturation. <br>It was added in [[Version 1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]].
+
+Being one of the strongest items in *Reg's More Foods* simply because of its sheer utility in crafting other foods, it is also the hardest ingredient to obtain in Minecraft's early game. The only way to really stockpile it is from either challenging an Ocean Monument, or beating the game.
+
+The easiest way to get it is from finding a Plains Village chest or a Desert Temple chest, with the second "easiest" being from a Trial Chamber Spawner's loot.<br>If you manage to get your hands on some **Cheese**, it would be best to save as much of it as you can!
+
+Somehow, this item's rarity color is "common".
 ### Overview
 |Cheese|
 |:-:|
-|![cheese](https://github.com/user-attachments/assets/b6385a7d-3bb2-4788-9135-155ce68ba70c)|
+|![Cheese (big icon)](https://github.com/user-attachments/assets/05ec7a2b-c53a-4e55-9092-dc8ebf3adfb0)|
 |Rarity Color: Common|
-|Nutrition: 4 (2x 🍗)|
+|Nutrition: 4 (2 🍗)|
 |Saturation: 3.6|
 |Stackable: Yes (64)|
 
 ### Obtaining
 #### Crafting
-Cheese can be obtained from using a Sponge or End Stone in a Stonecutter.
+Cheese can be crated from using a Sponge or End Stone block in a Stonecutter.
 <br>An in-game recipe can be found in the Crafting Table's Recipe Book once one of the two ingredients have been obtained.
 |Ingredients|Recipe|
 |-|-|
@@ -28,7 +31,7 @@ APR, or "Amount Per Roll", refers to how many of the item can be obtained per sl
 |Structure|Container|APR|Weight|
 |:-:|:-:|:-:|:-:|
 |Plains Village|Any Non-Job Chest|1|2|
-|Desert Temple|Chest|1-3|5|
+|Desert Pyramid|Loot Chest|1-3|5|
 |Trial Chamber|*Non-Ominous Trial Spawner|2-3|3|
 
 *"Non-Ominous Trial Spawner" means any Trial Spawner that *didn't* drop a Trial Key when completed, and *wasn't* activated from the Trial Omen effect.
@@ -37,35 +40,46 @@ APR, or "Amount Per Roll", refers to how many of the item can be obtained per sl
 Consuming **Cheese** restores 4 Hunger Points (2 🍗) and 3.6 saturation.
 
 #### Crafting Recipes
-![image](https://github.com/user-attachments/assets/d43a8c39-2753-4454-b9c8-cde8cd6beddb)
-
-|Name|Ingredients|Recipe|
-|:-:|:-:|:-:|
-|[[Meaty Pizza Slice]]|2x **Cheese**, 1x Cooked Meat, <br>3x [[Tomato Sauce]], <br>2x Wheat, 1x Egg|![meaty pizza slice recipe](https://github.com/user-attachments/assets/53134ec3-df23-46af-adc8-ae838bd93616)|
-|[[Cheese Pizza Slice]]|3x **Cheese**, 3x [[Tomato Sauce]], <br>2x Wheat, 1x Egg|![cheese pizza slice recipe](https://github.com/user-attachments/assets/ae38b7bc-8229-49bc-ac52-beff3cea7729)|
-|[[Veggie Pizza Slice]]|2x **Cheese**, 1x Vegetable/[[Tofu]], <br>3x [[Tomato Sauce]], <br>2x Wheat, 1x Egg|![veggie pizza slice recipe](https://github.com/user-attachments/assets/2d205f31-ac36-43a1-a490-9e0914ea6bb1)|
-|[[MCT Sandwich]]|6x Wheat, 1x Cooked Meat, <br>1x **Cheese**, 1x [[Tomato]]|![mct sandwich recipe](https://github.com/user-attachments/assets/c7df0ec4-d349-43e9-920b-9303477169be)|
-|[[Cheesecake]]|3x **Cheese**, 2x Egg, <br>1x Milk Bucket, 2x Wheat, 1x Sugar|![cheesecake recipe](https://github.com/user-attachments/assets/515edb1c-5c0a-4060-b5f2-f0e2db9b771d)|
-|[[Taco]]|1x **Cheese**, 3x Wheat, <br>1x Cooked Meat|![taco recipe](https://github.com/user-attachments/assets/b96a4573-0025-4866-bc52-2b6f48fa889b)|
-|[[Veggie Taco]]|1x **Cheese**, 3x Wheat, <br>1x Vegetable/[[Tofu]]|![veggie taco recipe](https://github.com/user-attachments/assets/fad2604a-d7c5-414c-a799-aef2aa2ac8e8)|
-
+**Cheese** can be used to craft the following items:
+* [[Bowl of Chicken Parmesan]]
+* [[Bowl of Lasagna]]
+* [[Bowl of Mac & Cheese]]
+* [[Bowl of Poutine]]
+* [[Burrito]]
+* [[Cheese Pizza Slice]]
+* [[Cheeseburger]]
+* [[Cheesecake]]
+* [[Chicken Burger]]
+* [[Farmer's Delight Burger]]
+* [[Fillet Burger]]
+* [[Grilled(?) Cheese Sandwich|Grilled Cheese Sandwich]]
+* [[MCT Sandwich]]
+* [[Meaty Pizza Slice]]
+* [[Pierogi]]
+* [[Quesadilla]]
+* [[Slice of Shepard's Pie]]
+* [[Sponge]]
+* [[Taco]]
+* [[Veggie Burrito]]
+* [[Veggie Pizza Slice]]
+* [[Veggie Quesadilla]]
+* [[Veggie Taco]]
 ### Advancements
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |![edible gold](https://github.com/user-attachments/assets/1b179136-d20a-4b99-9950-c79cdbabf8eb)|[[Edible Gold\|Advancements#edible-gold]]|Obtain Cheese through cutting Sponges or End Stone in a Stonecutter|[[Making The Cut\|Advancements#making-the-cut]]|Have Cheese in your inventory. The method of which the player obtains it doesn't matter--as long it's there.| `rmf:edible_gold`
 |![making the cut icon](https://github.com/user-attachments/assets/2efe423d-63f4-4239-8fb7-406330275396)|[[Making The Cut\|Advancements#making-the-cut]]|Use a Stonecutter to slice a food into smaller, easier to eat foods|[[Extra Dietary Options\|Advancements#extra-dietary-options]]|Use a Stonecutter to craft any item added by *Reg's More Foods*| `rmf:making_the_cut`
-|![extra dietary options icon](https://github.com/user-attachments/assets/4143a8b4-5b51-4358-85d5-823822a25517)|[[Extra Dietary Options\|Advancements#extra-dietary-options]]|Craft any food added by Reg's More Foods|[[Reg's More Foods\|Advancements#regs-more-foods]]|--| `rmf:crafted_food`
-|![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/79abbc9a-1832-439c-8c63-f2a105dfb1b1)|[[The Gourmand\|Advancements#the-gourmand]]|Eat every consumable item added by Reg's More Foods, and probably still be hungry somehow|[[Reg's More Foods\|Advancements#regs-more-foods]]|Consume *all* food and drink items added by the Reg's More Foods| `rmf:the_gourmand`
+|![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/79abbc9a-1832-439c-8c63-f2a105dfb1b1)|[[The Gourmand\|Advancements#the-gourmand]]|Eat every consumable item added by Reg's More Foods, and probably still be hungry somehow|[[Reg's More Foods\|Advancements#regs-more-foods]]|Consume *all* food and drink items added by *Reg's More Foods*| `rmf:the_gourmand`
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![cheese icon](https://github.com/user-attachments/assets/c8a6bdcd-10b1-4967-8519-9f65c9d42be2)|Cheese|`rmf:cheese`|
+|![Cheese (small icon)](https://github.com/user-attachments/assets/12ca04a7-5f19-4c7a-a622-d94cbf64e936)|Cheese|`rmf:cheese`|
 ### History
 |Version|Changes|
 |:-:|-|
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Cheese (probably?)|
 |[[v1.0]]|- Removed Cheese from the `veg_burrito_ingredients` tag due to recipe conflicts|
-|[[v1.1]]|- Cheese can now be found in Plains Village chests. Despite the Changelog stating so, it cannot be found in Desert Temple chests<br>- Tweaked the texture of Cheese<br>- Fixed a bug where Tropical Fish obtained from fishing and killing Tropical Fish appeared as Cheese|
+|[[v1.1]]|- Cheese can now be found in Plains Village chests. Despite the Changelog stating so, it cannot yet be found in Desert Temple chests<br>- Tweaked the texture of Cheese<br>- Fixed a bug where Tropical Fish obtained from fishing and killing Tropical Fish appeared as Cheese|
 |[[v1.1.1]]|- Discovered a bug where Expert Level Fishermen bought Cheese named "Tropical Fish"|
-|[[v1.2]]|- Cheese can now be found in Desert Temple chests and Non-Ominous Trial Spawners|
+|[[v1.2]]|- Cheese can now be found in Desert Pyramid loot chests and Non-Ominous Trial Spawners|
