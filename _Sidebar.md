@@ -13,8 +13,10 @@
 * [[Impossible Burger]]
 * [[MCT Sandwich]]
 * [[Veggie Burrito]]
+* [[Frosted Pumpkin Pie]]
+* [[Hot Dog]]
 ### Starters
-*
+* [[Veggie Dog]]
 ### Appetizers
 *
 ### Sides
