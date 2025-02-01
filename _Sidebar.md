@@ -2,6 +2,8 @@
 ## Foods
 ### Entrées
 * [[Beef Burger]]
+* [[Bowl of Cooked Rice]]
+* [[Bowl of Fried Rice]]
 * [[Burrito]]
 * [[Cheeseburger]]
 * [[Cheesecake]]
@@ -26,9 +28,10 @@
 ### Drinks
 * [[Apple Juice]]
 ### Ingredients
-* [[Cheese]]
-* [[Tomato]]
 * [[Assorted Seasoning]]
+* [[Cheese]]
+* [[Rice Grain]]
+* [[Tomato]]
 ### Misc
 *
 ## Advancements
