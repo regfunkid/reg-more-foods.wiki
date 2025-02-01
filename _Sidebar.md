@@ -2,8 +2,6 @@
 ## Foods
 ### Entrées
 * [[Beef Burger]]
-* [[Bowl of Cooked Rice]]
-* [[Bowl of Fried Rice]]
 * [[Burrito]]
 * [[Cheeseburger]]
 * [[Cheesecake]]
@@ -20,11 +18,12 @@
 * [[Kabob]]
 * [[Meaty Pizza Slice]]
 ### Starters
+* [[Bowl of Fried Rice]]
 * [[Veggie Dog]]
 ### Appetizers
 *
 ### Sides
-*
+* [[Bowl of Cooked Rice]]
 ### Drinks
 * [[Apple Juice]]
 ### Ingredients
