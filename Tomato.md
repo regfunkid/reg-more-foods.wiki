@@ -13,9 +13,9 @@
 ### Obtaining
 #### Block Breaking
 
-|Ingredients|Recipe|
+|Directions|Recipe|
 |-|-|
-|Tomatoes can be obtained from <br>breaking a Tomato Crop.|![tomato](https://github.com/user-attachments/assets/6175527b-e72b-4d5b-8b2d-f7b96124642e)|
+|Tomatoes can be obtained from <br>breaking a fully grown Tomato Crop.|![tomato](https://github.com/user-attachments/assets/6175527b-e72b-4d5b-8b2d-f7b96124642e)|
 
 ### Usage
 Eating a **Tomato** restores 2 Hunger Points (1 🍗) and 1 Saturation. <br>Unlike the real world, eating **Tomatoes** on their own is not worth it unless you're starving to death.
