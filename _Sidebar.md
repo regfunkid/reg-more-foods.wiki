@@ -31,6 +31,7 @@
 * [[Cheese]]
 * [[Rice Grain]]
 * [[Tomato]]
+* [[Vegetable Oil]]
 ### Misc
 *
 ## Advancements
