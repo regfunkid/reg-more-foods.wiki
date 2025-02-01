@@ -16,7 +16,7 @@ Somehow, this item's rarity color is "common".
 
 ### Obtaining
 #### Crafting
-Cheese can be crated from using a Sponge or End Stone block in a Stonecutter.
+Cheese can be crafted from using a Sponge or End Stone block in a Stonecutter.
 <br>An in-game recipe can be found in the Crafting Table's Recipe Book once one of the two ingredients have been obtained.
 |Ingredients|Recipe|
 |-|-|
