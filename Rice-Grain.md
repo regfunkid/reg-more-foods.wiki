@@ -34,7 +34,7 @@ APR, or "Amount Per Roll", refers to how many of the item can be obtained per sl
 **Rice Grain** can be used to craft the following items:
 * [[Bowl of Fried Rice]]
 * [[Bowl of Cooked Rice]]
-* Itself (See [[Above Crafting Recipe|Rice Grain#Obtaining]])
+* Itself (See [[Above Crafting Recipe|Rice Grain#Crafting]])
 ### Advancements
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
