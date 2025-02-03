@@ -19,10 +19,11 @@ An **Appetizer** is, in the interests of this pack, a snack or dessert. **Appeti
 
 ### Drinks 
 (🥛)<br>
-**Drinks** are... drinks. Any food that can be consumed in a bottle or other drinking-apparatus is a **Drink**. Not all **Drinks** can be consumed at any time, but they are still classified as **Drinks** simply because they are consumed as a liquid. <br>**Drinks** are the only food that play a specific drinking sound effect when consumed--an example of this is [[Yogurt|Bottle Of Yogurt]]. If it sounds like a Honey Bottle when you consume it, it's not a **Drink**!
+**Drinks** are... drinks. Any food that can be consumed in a bottle or other drinking-apparatus is a **Drink**. Not all **Drinks** can be consumed at any time, but they are still classified as **Drinks** simply because they are consumed as a liquid. <br>**Drinks** are the only food that play a specific drinking sound effect when consumed--an example of something that is *not* a **Drink** is [[Yogurt|Bottle Of Yogurt]]. If it sounds like a Honey Bottle when you consume it, it's not a **Drink**!
 
 ### Ingredients 
 (🍅)<br>
-If the food can be used to make other foods, it's an **Ingredient**. Typically shares attributes with Sides, so if a food seems like a Side but is used to make another food (even if it's only 1 recipe), it's an **Ingredient**.
+If the food can be used to make other foods, it's an **Ingredient**. Typically shares attributes with Sides, which may become confusing. 
+<br>To make it simple, Sides are foods which are specifically designed to be eaten, even if they can be used as an **Ingredient**. **Ingredients** are items/foods that are *specifically* designed to be used for crafting, even if they can be eaten.
 
-**Ingredients** share the trait of having tiny or miniscule amounts of nutrition/saturation, essentially making them terrible foods on their own. Unless you're starving, you're better off using an **Ingredient** to cook with.
+**Ingredients** (usually) share the trait of having small or next to miniscule amounts of nutrition/saturation, essentially making them terrible foods on their own. Unless you're starving, you're better off using an **Ingredient** to cook with.
