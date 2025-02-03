@@ -19,6 +19,7 @@
 * [[Veggie Burrito]]
 ### Starters
 * [[Bowl of Fried Rice]]
+* [[French Toast]]
 * [[Garlic Bread]]
 * [[Veggie Dog]]
 ### Appetizers
