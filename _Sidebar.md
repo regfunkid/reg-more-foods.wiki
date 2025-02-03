@@ -9,23 +9,25 @@
 * [[Farmer's Delight Burger]]
 * [[Fillet Burger]]
 * [[Fish & Chips]]
-* [[Grilled Cheese Sandwich]]
-* [[Impossible Burger]]
-* [[MCT Sandwich]]
-* [[Veggie Burrito]]
 * [[Frosted Pumpkin Pie]]
+* [[Grilled Cheese Sandwich]]
 * [[Hot Dog]]
+* [[Impossible Burger]]
 * [[Kabob]]
+* [[MCT Sandwich]]
 * [[Meaty Pizza Slice]]
+* [[Veggie Burrito]]
 ### Starters
 * [[Bowl of Fried Rice]]
+* [[Garlic Bread]]
 * [[Veggie Dog]]
 ### Appetizers
-*
+* [[Wheat Cracker]]
 ### Sides
 * [[Bowl of Cooked Rice]]
 ### Drinks
 * [[Apple Juice]]
+* [[Soy Milk Bucket]]
 ### Ingredients
 * [[Assorted Seasoning]]
 * [[Cheese]]
@@ -33,6 +35,8 @@
 * [[Tomato]]
 * [[Vegetable Oil]]
 ### Misc
+*
+## Items
 *
 ## Advancements
 *
