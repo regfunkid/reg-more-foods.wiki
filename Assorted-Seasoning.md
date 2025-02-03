@@ -1,4 +1,4 @@
-**Assorted Seasoning** is an [[ingredient|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#ingredients]] that is used for a few recipes. <br>It was added in [[Version 1.2 (The Thirst Quencher Update)|v1.2]].
+**Assorted Seasoning** is an [[ingredient|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#ingredients]] that is used for a few recipes. <br>It was added in [[Version 1.2 (Thirst Quencher Update)|v1.2]].
 
 It was added to fill the purpose of whatever real world spices would've been required for said recipes, as the technology for actually adding individual spices to Minecraft hasn't yet been created for datapacks (as of writing).
 ### Overview
