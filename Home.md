@@ -18,7 +18,7 @@ You can also find Reg's More Foods on [Planet Minecraft](https://www.planetminec
 
 If you host a vanilla server, you can either have everybody install the Resource Pack manually before they join (easier for you), or you can set up the Server Resource Pack in your server file to have it automatically prompt players to install and use it (easier for everyone but you). However, that involves uploading the resource pack to a website that lets you link it to that file, and doing so every time there's an update.
 
-If you host a server that uses a modpack, just use [[Modrinth|https://modrinth.com/datapack/reg-more-foods]]. Include the _Reg's More Foods_ mod in there and remember to update it whenever one is available. <br>If you can't use Modrinth for whatever reason, you can still download the mod from there or [[CurseForge|https://legacy.curseforge.com/minecraft/mc-mods/regs-more-foods]] and manually include it in your modpack.
+If you host a server that uses a modpack, just use [[Modrinth|https://modrinth.com/datapack/reg-more-foods]]. Include the _Reg's More Foods_ mod in there and remember to update it whenever one is available. <br>If you can't use Modrinth for whatever reason, you can still download the mod from there or [[CurseForge|https://curseforge.com/minecraft/mc-mods/regs-more-foods]] and manually include it in your modpack.
 
 > [!NOTE]
 > If this is your first time installing a data pack, you can use [this page on the Minecraft Wiki](https://minecraft.wiki/w/Tutorials/Installing_a_data_pack) for help. For installing a resource pack, you can use [this page on the wiki](https://minecraft.wiki/w/Tutorials/Loading_a_resource_pack) instead.
