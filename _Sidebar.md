@@ -40,9 +40,9 @@
 * [[Vegetable Oil]]
 ### Misc
 *
-## Items
-*
-## Advancements
+## Other Information
+* [[Advancements]]
+### Items
 *
 ## Changelogs
 * [[v1.2.1]] <-- Current Version!
