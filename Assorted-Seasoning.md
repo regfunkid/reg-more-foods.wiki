@@ -24,7 +24,7 @@ It was added to fill the purpose of whatever real world spices would've been req
 * [[Garlic Bread]]
 * [[Honey Garlic Chicken]]
 * [[Ominous Cookie]]
-* [[Wheat Crackers]]
+* [[Wheat Cracker]]
 
 ### Advancements
 
