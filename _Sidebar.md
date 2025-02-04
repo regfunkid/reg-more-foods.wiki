@@ -18,9 +18,12 @@
 * [[Meaty Pizza Slice]]
 * [[Veggie Burrito]]
 ### Starters
+* [[Bowl of Chicken Parmesan]]
 * [[Bowl of Fried Rice]]
 * [[French Toast]]
 * [[Garlic Bread]]
+* [[Honey Garlic Chicken]]
+* [[Ominous Cookie]]
 * [[Veggie Dog]]
 ### Appetizers
 * [[Wheat Cracker]]
