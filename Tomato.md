@@ -20,6 +20,28 @@
 ### Usage
 Eating a **Tomato** restores 2 Hunger Points (1 🍗) and 1 Saturation. <br>Unlike the real world, eating **Tomatoes** on their own is not worth it unless you're starving to death.
 
+#### Crafting Recipes
+**Tomatoes** can be used to craft the following items:
+* [[Quesadilla]]
+* [[Veggie Quesadilla]]
+* [[Impossible Burger]]
+* [[Bone Stock]]
+* [[Veggie Pizza Slice]]
+* [[Stuffed Potato]]
+* [[Farmer's Delight Burger]]
+* [[Beef Burger]]
+* [[Cheeseburger]]
+* [[Chicken Burger]]
+* [[Veggie Burrito]]
+* [[MCT Sandwich]]
+* [[Salad]]
+* [[Tomato Sauce]]
+* [[Tomato Seeds]]
+* [[Bowl of Lasagna]]
+* [[Taco]]
+* [[Veggie Taco]]
+* [[Kabob]]
+* Red Dye (2x)
 ### Advancements
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
