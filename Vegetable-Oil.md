@@ -17,10 +17,9 @@ The item is, surprisingly, technically edible and is thus required for both the 
 ### Usage
 If consumed, **Vegetable Oil** has a 50% chance to inflict the player with Nausea 1 for 15 seconds, and a 30% chance to inflict the player with Poison 1 for 15 seconds. It is recommended that you do not drink this for fun.
 
->[!NOTE]
-> In Minecraft terms, one bottle is roughly 250ml of real life liquid. This means that all drinks in *Reg's More Foods*--as well as **Vegetable Oil** bottles--are *also* 250ml.
-><br>The player consumes this much liquid, at once, every time the item is used. [[Here is an image of how much 250ml of Olive Oil is in real life|https://www.maidaoglass.com/wp-content/uploads/2021/02/clear-Olive-Oil-Glass-Bottle-3.jpg]].
-><br>On an totally unrelated note, did you know that consuming more than 3 TEASPOONS (~15ml) of Olive Oil at once in a day *might* begin to upset your stomach?
+>[!WARNING]
+> Minecraft Steve (also known as John Minecraft) is notorious for being able to perform inhumane stunts, such as surviving 22m (72ft) falls without anything to break his fall, carrying several thousand pounds of pure Gold Blocks without slowing down whatsoever, and being able to consume entire meals of Cooked Chicken and 192 Karat Golden Apples.
+><br> In *Reg's More Foods*, Steve can consume an entire bottle of **Vegetable Oil** with minimal injury--but please do not try this at home! Drinking an entire 500ml bottle of Olive Oil/Vegetable Oil in real life **will kill you!**  
 #### Crafting Recipes
 **Vegetable Oil** can be used to craft the following items:
 * [[Garlic Bread]]
