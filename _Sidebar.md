@@ -45,7 +45,9 @@
 ### Items
 *
 ## Changelogs
-* [[v1.2.1]] <-- Current Version!
+* [[v1.2.3]] <-- Current Version!
+* [[v1.2.2]]
+* [[v1.2.1]]
 * [[v1.2 (Thirst Quencher Update)|v1.2]]
 * [[v1.1.1]]
 * [[v1.1 (The Gourmand Update)|v1.1]]
