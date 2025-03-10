@@ -42,6 +42,7 @@
 *
 ## Other Information
 * [[Advancements]]
+* [[Food Classifications]]
 ### Items
 *
 ## Changelogs
