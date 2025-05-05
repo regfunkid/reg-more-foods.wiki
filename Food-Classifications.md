@@ -23,7 +23,7 @@ An **Appetizer** is, in the interests of this pack, a snack or dessert. **Appeti
 
 ### Ingredients 
 (🍅)<br>
-If the food can be used to make other foods, it's an **Ingredient**. Typically shares attributes with Sides, which may become confusing. 
-<br>To make it simple, Sides are foods which are specifically designed to be eaten, even if they can be used as an **Ingredient**. **Ingredients** are items/foods that are *specifically* designed to be used for crafting, even if they can be eaten.
+If the food can be used to make other foods, it's an **Ingredient**. Typically shares attributes with Sides, which may become confusing.
+<br>An item is NOT an **Ingredient** if it's only used to craft 1 item--for example, a [[Coconut]] isn't an **Ingredient**, because it's only used to make [[Coconut Chunks]]. [[Cheese]] is an **Ingredient** because it has more than one crafting recipe.
 
 **Ingredients** (usually) share the trait of having small or next to miniscule amounts of nutrition/saturation, essentially making them terrible foods on their own. Unless you're starving, you're better off using an **Ingredient** to cook with.
