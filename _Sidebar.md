@@ -46,7 +46,8 @@
 ### Items
 *
 ## Changelogs
-* [[v1.2.3]] <-- Current Version!
+* [[v1.3.0a|v1.3a]] <-- Current Version!
+* [[v1.2.3]]
 * [[v1.2.2]]
 * [[v1.2.1]]
 * [[v1.2 (Thirst Quencher Update)|v1.2]]
