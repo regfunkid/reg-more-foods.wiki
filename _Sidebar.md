@@ -35,6 +35,7 @@
 ### Ingredients
 * [[Assorted Seasoning]]
 * [[Cheese]]
+* [[Cottage Cheese]]
 * [[Rice Grain]]
 * [[Tomato]]
 * [[Vegetable Oil]]
