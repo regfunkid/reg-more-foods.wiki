@@ -56,6 +56,7 @@ Consuming **Cheese** restores 4 Hunger Points (2 🍗) and 3.6 saturation.
 * [[MCT Sandwich]]
 * [[Meaty Pizza Slice]]
 * [[Pierogi]]
+* [[Pizza Pouch]]
 * [[Quesadilla]]
 * [[Slice of Shepard's Pie]]
 * [[Sponge]]
