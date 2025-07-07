@@ -5,7 +5,7 @@ If finding regular [[Cheese|Cheese]] is too difficult, or simply impossible in y
 Crafting it requires [[Apple Cider Vinegar|Apple Cider Vinegar]] and [[Assorted Seasoning|Assorted Seasoning]], but it is a craftable version of Cheese for those who cannot obtain it normally.
 
 ### Overview
-|Cheese|
+|Cottage Cheese|
 |:-:|
 |![Cottage Cheese (big icon)](https://github.com/user-attachments/assets/82dd6cc7-5869-454e-aea9-48cc0ef9947d)|
 |Rarity Color: Common|
