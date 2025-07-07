@@ -23,6 +23,7 @@
 * [[French Toast]]
 * [[Garlic Bread]]
 * [[Honey Garlic Chicken]]
+* [[Bowl of Lasagna]]
 * [[Ominous Cookie]]
 * [[Veggie Dog]]
 ### Appetizers
@@ -34,6 +35,7 @@
 * [[Soy Milk Bucket]]
 ### Ingredients
 * [[Assorted Seasoning]]
+* [[Apple Cider Vinegar]]
 * [[Cheese]]
 * [[Cottage Cheese]]
 * [[Rice Grain]]
