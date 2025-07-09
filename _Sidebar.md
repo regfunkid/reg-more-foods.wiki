@@ -22,6 +22,7 @@
 * [[Bowl of Fried Rice]]
 * [[French Toast]]
 * [[Garlic Bread]]
+* [[Bowl of Mac & Cheese]]
 * [[Honey Garlic Chicken]]
 * [[Bowl of Lasagna]]
 * [[Ominous Cookie]]
@@ -39,6 +40,7 @@
 * [[Cheese]]
 * [[Cottage Cheese]]
 * [[Rice Grain]]
+* [[Pasta]]
 * [[Tomato]]
 * [[Vegetable Oil]]
 ### Misc
