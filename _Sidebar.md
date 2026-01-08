@@ -51,7 +51,8 @@
 ### Items
 *
 ## Changelogs
-* [[v1.3.0a|v1.3a]] <-- Current Version!
+* [[v1.3.0b (Dimensional Dining Update)|v1.3b]] <-- Current Version!
+* [[v1.3.0a|v1.3a]]
 * [[v1.2.4]]
 * [[v1.2.3]]
 * [[v1.2.2]]
