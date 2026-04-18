@@ -19,7 +19,7 @@ Biomes in this tag will allow [[Blackberries]] to appear when the player is [[Pu
 
 ### `rmf:has_blueberries`
 Biomes in this tag will allow [[Blueberries]] to appear when the player is [[Punnet Gathering|Punnet#Punnet-Gathering]].
-<br>Also shares entries with [[#rmf:has_taiga_beans|RMF-World-Gen-Tags#rmfhastaigabeans]]
+<br>Also shares entries with [[#rmf:has_taiga_beans|RMF-World-Gen-Tags#rmfhas_taiga_beans]].
 <details> <summary>rmf:has_blueberries</summary>
 
 ```
@@ -94,7 +94,7 @@ Biomes in this tag will allow [[Strawberries]] to appear when the player is [[Pu
 
 ### `rmf:has_taiga_beans`
 Biomes in this tag will allow [[Taiga Beans]] to appear when the player is [[Punnet Gathering|Punnet#Punnet-Gathering]].
-<br>Also shares entries with [[#rmf:has_blueberries|RMF-World-Gen-Tags#rmfhasblueberries]]
+<br>Also shares entries with [[#rmf:has_blueberries|RMF-World-Gen-Tags#rmfhas_blueberries]].
 <details> <summary>rmf:has_taiga_beans</summary>
 
 ```
