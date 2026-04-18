@@ -11,10 +11,10 @@
 
 ### Obtaining
 #### Crafting
-
+There is an alternative recipe for this item that uses [[Dough]], though it's not listed here. It can be found in-game!
 |Ingredients|Recipe|
 |-|-|
-|6x Wheat, 1x [[Cheese]], <br>1x Mushroom Stew, 1x Cooked Meat Item|![burrito](https://github.com/user-attachments/assets/375e0c57-9c21-4845-9acc-99c047daf0e4)|
+|6x Wheat, 1x [[Cheese]]\[[Cottage Cheese]], <br>1x Mushroom Stew, 1x [[Cooked Meat\|RMF-Item-Tags#rmfcooked_meats]]|![burrito](https://github.com/user-attachments/assets/375e0c57-9c21-4845-9acc-99c047daf0e4)|
 
 ### Usage
 Eating a **Burrito** restores 12 Hunger Points (6 🍗) and 12 Saturation.
