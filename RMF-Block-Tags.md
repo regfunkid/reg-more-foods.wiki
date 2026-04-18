@@ -72,7 +72,7 @@ Blocks in this tag can be mined like a pickaxe when holding a [[Crowbar]].
 </details>
 
 ### `rmf:block/heats_baking_pan_always`
-Blocks in this tag will always heat the Baking Pan when cooked on it. Putting a block in this tag won't make the Baking Pan work on its own--the block also needs to be in the `#rmf:block/can_heat_baking_pan` tag.
+Blocks in this tag will always heat the Baking Pan when cooked on it. Putting a block in this tag won't make the Baking Pan work on its own--the block also needs to be in the [[#rmf:block/can_heat_baking_pan|RMF-Block-Tags#rmfblockcan_heat_baking_pan]] tag.
 <details> <summary>rmf:block/heats_baking_pan_always</summary>
 
 ```
@@ -86,7 +86,7 @@ Blocks in this tag will always heat the Baking Pan when cooked on it. Putting a 
 </details>
 
 ### `rmf:block/heats_baking_pan_if_lit`
-Blocks in this tag will only heat the Baking Pan if they've been turned on, or "lit". Putting a block in this tag won't make the Baking Pan work on its own--the block also needs to be in the `#rmf:block/can_heat_baking_pan` tag.
+Blocks in this tag will only heat the Baking Pan if they've been turned on, or "lit". Putting a block in this tag won't make the Baking Pan work on its own--the block also needs to be in the [[#rmf:block/can_heat_baking_pan|RMF-Block-Tags#rmfblockcan_heat_baking_pan]] tag.
 <details> <summary>rmf:block/heats_baking_pan_if_lit</summary>
 
 ```
@@ -102,7 +102,7 @@ Blocks in this tag will only heat the Baking Pan if they've been turned on, or "
 </details>
 
 ### `rmf:block/heats_frying_pan_always`
-Blocks in this tag will always heat the Frying Pan when cooked on it. Putting a block in this tag won't make the Frying Pan work on its own--the block also needs to be in the `#rmf:block/can_heat_frying_pan` tag.
+Blocks in this tag will always heat the Frying Pan when cooked on it. Putting a block in this tag won't make the Frying Pan work on its own--the block also needs to be in the [[#rmf:block/can_heat_frying_pan|RMF-Block-Tags#rmfblockcan_heat_frying_pan]] tag.
 <details> <summary>rmf:block/heats_frying_pan_if_lit</summary>
 
 ```
@@ -117,7 +117,7 @@ Blocks in this tag will always heat the Frying Pan when cooked on it. Putting a 
 </details>
 
 ### `rmf:block/heats_frying_pan_if_lit`
-Blocks in this tag will only heat the Frying Pan if they've been turned on, or "lit". Putting a block in this tag won't make the Frying Pan work on its own--the block also needs to be in the `#rmf:block/can_heat_frying_pan` tag.
+Blocks in this tag will only heat the Frying Pan if they've been turned on, or "lit". Putting a block in this tag won't make the Frying Pan work on its own--the block also needs to be in the [[#rmf:block/can_heat_frying_pan|RMF-Block-Tags#rmfblockcan_heat_frying_pan]] tag.
 <details> <summary>rmf:block/heats_frying_pan_if_lit</summary>
 
 ```
