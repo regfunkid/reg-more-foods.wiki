@@ -55,13 +55,6 @@ Items in this tag can be used to craft [[Bowls of Cat Food|Bowl of Cat Food]].
 ```
 </details>
 
-### 
-<details> <summary>rmf:</summary>
-
-```
-```
-</details>
-
 ### `rmf:cooked_meats`
 Items in this tag are defined as Cooked Meats for various crafting recipes.
 <details> <summary>rmf:cooked_meats</summary>
@@ -130,7 +123,7 @@ Items in this tag can be used to craft [[Dumplings|Dumpling]]. The Pottery Sherd
 
 ### `rmf:frying_pan_cookable`
 Items in this tag are for vanilla items that can be fried in a [[Frying Pan]].
-<details> <summary>rmf:</summary>
+<details> <summary>rmf:frying_pan_cookable</summary>
 
 ```
 {
