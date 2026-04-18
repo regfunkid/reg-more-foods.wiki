@@ -109,7 +109,7 @@ Biomes in this tag will allow [[Taiga Beans]] to appear when the player is [[Pun
 </details>
 
 ### `rmf:has_wild_crops`
-Biomes in this tag will allow the player to find either [[Wild Carrots|Wild Carrot]] or [[Wild Potatoes|Wild Potato]] when [[Punnet Gathering|Punnet#Punnet-Gathering]]
+Biomes in this tag will allow the player to find either [[Wild Carrots|Wild Carrot]] or [[Wild Potatoes|Wild Potato]] when [[Punnet Gathering|Punnet#Punnet-Gathering]].
 <details> <summary>rmf:has_wild_crops</summary>
 
 ```
