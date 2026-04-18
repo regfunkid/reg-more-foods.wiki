@@ -10,6 +10,7 @@
 * [[Advancements]]
 * [[Food Classifications]]
 * [[Misc Items]]
+* [[Datapack Tags]]
 ## Changelogs
 * [[v1.4.1]] <-- Current Version!
 * [[v1.4|v1.4]]
