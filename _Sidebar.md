@@ -1,4 +1,4 @@
-# Quick Menu (W.I.P)
+# Quick Menu
 ## Foods
 ### Entrées
 * [[Beef Burger]]
