@@ -13,7 +13,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|2x Bread, 1x Leaves/Carrot/Dried Kelp, <br>1x [[Tomato]], 1x Raw Beef |![beef burger recipe](https://github.com/user-attachments/assets/b47bc881-e642-4956-a248-b9854a7b8beb)|
+|2x Bread, 1x [[Lettuce Leaf]], <br>1x [[Tomato]], 1x Raw Beef/Porkchop |<img width="240" height="135" alt="beef_burger" src="https://github.com/user-attachments/assets/112fb6f4-3744-4cb1-ac07-2c355144d3c9" />|
 
 ### Usage
 Eating a **Beef Burger** restores 10 Hunger Points (5 🍗) and 8 Saturation.
@@ -31,3 +31,4 @@ Eating a **Beef Burger** restores 10 Hunger Points (5 🍗) and 8 Saturation.
 |Version|Changes|
 |:-:|-|
 |[[v1.2]]|- Added Beef Burgers|
+|[[v1.3.0a\|v1.3a]]|- Beef Burgers can now be crafted with Porkchops|
