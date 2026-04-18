@@ -5,11 +5,11 @@
 ### [[Appetizers]]
 ### [[Sides]]
 ### [[Drinks]]
-### [[Ingredients]]
-### [[Misc Items]]
+### [[Ingredients]] 
 ## Other Information
 * [[Advancements]]
 * [[Food Classifications]]
+* [[Misc Items]]
 ## Changelogs
 * [[v1.4.1]] <-- Current Version!
 * [[v1.4|v1.4]]
