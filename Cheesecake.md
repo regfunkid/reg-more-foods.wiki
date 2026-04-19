@@ -13,11 +13,12 @@
 
 |Ingredients|Recipe|
 |-|-|
-|3x [[Cheese]], 2x Egg, <br>1x Milk Bucket, 2x Wheat, 1x Sugar |![cheesecake](https://github.com/user-attachments/assets/25aa1446-e3ed-4add-8576-39f07139a50e)|
+|3x [[Cheese]]/[[Cottage Cheese]], 2x Egg, <br>1x Milk Bucket, 2x Wheat, 1x Sugar |![cheesecake](https://github.com/user-attachments/assets/25aa1446-e3ed-4add-8576-39f07139a50e)|
 
 ### Usage
 Eating **Cheesecake** restores 9 Hunger Points (4.5 🍗) and 4.5 Saturation.
 
+This item can be placed in an Item Frame to display it!
 ### Advancements
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
@@ -31,3 +32,4 @@ Eating **Cheesecake** restores 9 Hunger Points (4.5 🍗) and 4.5 Saturation.
 |Version|Changes|
 |:-:|-|
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Cheesecake|
+|[[v1.4]]|- Added a new Item Frame model for Cheesecake<br>- Cheesecake now restores 6 Saturation (from 4.5)|
