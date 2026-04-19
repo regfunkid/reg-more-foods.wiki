@@ -13,7 +13,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|2x Bread, 1x Leaves/Carrot/Dried Kelp, <br>1x [[Tomato]], 1x Raw Chicken, 1x [[Cheese]] |![chicken_burger](https://github.com/user-attachments/assets/9b33af93-6907-4da5-8946-46d0a0b270ae)|
+|2x Bread, 1x [[Lettuce Leaf]], <br>1x [[Tomato]], 1x Raw Chicken, 1x [[Cheese]]/[[Cottage Cheese]] |![chicken_burger](https://github.com/user-attachments/assets/9b33af93-6907-4da5-8946-46d0a0b270ae)|
 
 ### Usage
 Eating a **Chicken Burger** restores 10 Hunger Points (5 🍗) and 8 Saturation.
