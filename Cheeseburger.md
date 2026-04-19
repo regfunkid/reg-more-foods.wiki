@@ -13,7 +13,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|2x Bread, 1x Leaves/Carrot/Dried Kelp, <br>1x [[Tomato]], 1x Raw Beef, 1x [[Cheese]] |![cheeseburger](https://github.com/user-attachments/assets/69590769-ddfc-440d-a749-03f6bba4d11e)|
+|2x Bread, 1x [[Lettuce Leaf]], 1x [[Tomato]], <br>1x Raw Beef/Porkchop, 1x [[Cheese]]/[[Cottage Cheese]] |![cheeseburger](https://github.com/user-attachments/assets/a890e2d6-8d84-4c14-9652-8e3e54d1f651)|
 
 ### Usage
 Eating a **Cheeseburger** restores 14 Hunger Points (7 🍗) and 9 Saturation.
@@ -31,3 +31,4 @@ Eating a **Cheeseburger** restores 14 Hunger Points (7 🍗) and 9 Saturation.
 |Version|Changes|
 |:-:|-|
 |[[v1.2]]|- Added Cheeseburgers|
+|[[v1.3.0a\|v1.3a]]|- Cheeseburgers can now be crafted with Porkchops|
