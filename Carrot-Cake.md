@@ -18,6 +18,7 @@ There is an alternative recipe for this that uses Dough, but it isn't displayed 
 ### Usage
 Eating a **Carrot Cake** restores 9 Hunger Points (4.5 🍗) and 6 Saturation.
 
+This item can be placed in an Item Frame to display it!
 ### Advancements
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
