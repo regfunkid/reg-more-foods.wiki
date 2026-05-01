@@ -17,7 +17,7 @@
 ### Usage
 Eating a **Cooked Ham** restores 9 Hunger Points (4.5 🍗) and 13 Saturation.
 
-This item takes 2.2 seconds to fully consume.
+This item takes 2.2 seconds to fully consume, and gives the player a Bone when eaten.
 ### Advancements
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
