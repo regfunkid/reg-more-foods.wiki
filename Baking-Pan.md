@@ -15,7 +15,7 @@
 
 ### Usage
 **Baking Pans** function identically to [[Frying Pans|Frying Pan]]. To use them, hold the ingredient in your offhand, and hold your Use Key on the **Baking Pan**.
-<br>You must be standing behind a [[Heat Source|Baking-Pan#HeatSources]] in order to bake an item. The "hotter" the source, the faster it will bake an item.
+<br>You must be standing behind a [[Heat Source|Baking-Pan#heat-sources]] in order to bake an item. The "hotter" the source, the faster it will bake an item.
 
 **Baking Pans** can also be used as for combat, dealing +10 Attack Damage and applying Fire Aspect I.
 <br>However, they take twice as much damage when used as a weapon, and only have 80 durability. They don't lose durability when baking items.
