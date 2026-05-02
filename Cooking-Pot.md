@@ -1,5 +1,5 @@
 **Cooking Pots** are an item that currently have no functionality. They will eventually be used for crafting foods and drinks like soups, coffee, and tea.
-<br>It was added in [[Version 1.3.0a|v1.3a]].
+<br>They were added in [[Version 1.3.0a|v1.3a]].
 
 ### Overview
 |Cooking Pot|
