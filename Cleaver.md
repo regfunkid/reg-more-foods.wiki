@@ -16,7 +16,7 @@
 |4x Iron Ingot, 1x Stick|![cleaver recipe](https://github.com/user-attachments/assets/30b59139-22c4-4966-817b-ff308fddd2d8)|
 
 ### Usage
-**Cleavers** have natural Looting 2 on them, and deal +7 Attack Damage. They have 150 durability.
+**Cleavers** have natural Looting 2 on them, and deal +6 Attack Damage. They have 150 durability.
 
 When used to mine Cacti, they cause them to drop [[Cactus Fruit]]. When used to mine Cake, they drop as [[Cake Slices|Cake Slice]] proportional to the amount of slices eaten.
 <br>If you're feeling silly, you can put a **Cleaver** on your head... though it'll look painful.
