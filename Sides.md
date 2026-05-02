@@ -16,6 +16,7 @@ Reg's More Foods has a number of Sides for the player to pick from. Here's a lis
 * [[Charcoal on a Stick]]
 * [[Churro]]
 * [[Cooked Honeycomb]]
+* [[Cooked Pufferfish Tail]]
 * [[Corn on the Cob]]
 * [[Croissant]]
 * [[Dragon Fruit]]
