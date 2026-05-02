@@ -13,7 +13,6 @@ Reg's More Foods has a number of Appetizers for the player to pick from. Here's 
 * [[Chocolate Ice Cream]]
 * [[Cocoa Cookie]]
 * [[Cooked Chicken Wing]]
-* [[Cooked Pufferfish Tail]]
 * [[Cupcake]]
 * [[Dark Chocolate Bar]]
 * [[Diamond Apple]]
