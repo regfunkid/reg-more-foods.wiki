@@ -17,7 +17,7 @@ Before [[v1.3.0b|v1.3b]], you needed a [[Cleaver]] to drop **Bone-In Ham** from 
 ### Usage
 [[Frying|Frying-Pan#fryable-items]] this item creates [[Cooked Ham]].
 
-This item can be used as a weapon, and deals +5 Attack Damage.
+This item can be used as a weapon, and deals +4 Attack Damage.
 <br>Using it to kill another Hoglin grants the "Beating A Dead Hoglin" advancement.
 
 ### Advancements
