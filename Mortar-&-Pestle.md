@@ -1,60 +1,92 @@
-The **Mortar & Pestle** is an item that is used to crush or mash up various foods for recipes. <br>It was added in [[Version 1.2|https://github.com/regfunkid/reg-more-foods/wiki/v1.2]].
+**Mortar & Pestles** are an item used to crush or mash up various foods for recipes. <br>They were added in [[Version 1.2|https://github.com/regfunkid/reg-more-foods/wiki/v1.2]].
 ### Overview
 |Mortar & Pestle|
 |:-:|
 |![mortar and pestle](https://github.com/user-attachments/assets/92091f3e-aed0-419f-b837-61116620db5c)|
 |Rarity Color: Common|
-|Unbreakable: Yes|
 |Stackable: No|
 ### Obtaining
 #### Crafting
-
+Currently, there are 14 different **Mortar & Pestle** item variants. A Stone variant, a Brick variant, and one for each wood type. Each one can be displayed in an Item Frame.
 |Ingredients|Recipe|
 |-|-|
 |3x Stone, 1x Stick|![mortar and pestle recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/8ced9ab3-afcb-46d6-9e3f-d3ae7f0e2c26)|
 
 ### Usage
-To use the **Mortar & Pestle**, hold it in your offhand, and put the item you wish to grind up in your mainhand. Then, hold crouch.
+To use the **Mortar & Pestle**, hold a valid ingredient in the offhand and press the Use Key.
+<br>Before [[v1.3b]], this was done through holding the Crouch Key.
 
-After a short delay, it will be grinded and converted into a new item, and a grinding sound effect will be played. The **Mortar & Pestle** takes no damage from this action, and can be used infinitely.
-<br>Due to the way the item functions, only one item can be ground up at a time. However, this process can be sped up using the `Set Grinding Speed` setting in the config book.
-> [!NOTE]
-> The `Set Grinding Speed` setting in the config book has 3 values, and each value is written as "in ticks", meaning the grinding process will take *that many ticks* to run.
-> For example, selecting [10] for the setting will mean the **Mortar & Pestle** will take 10 ticks (1/2 a second) to grind 1 item.
-
-The resulting ground up items can then be placed into the [[Shaker Cup]] via the same process. The mashed items by themselves do not serve any other purpose, and cannot be eaten.
-
+This item can be displayed in an Item Frame!
 #### Grindable Items
-The following items can be used in the **Mortar & Pestle** to craft a new item.
+The following items can be processed in a **Mortar & Pestle**.
+<br>Items like flowers, Sugar Cane, and Blaze Rods will have boosted results over regular crafting when processed in a **Mortar & Pestle**.
 
-|Item|Result|
-|:-:|:-:|
-|Melon Slice|[[Melon Mash]]|
-|Sweet Berries|[[Sweet Berry Mash]]|
-|Glow Berries|[[Glow Berry Mash]]|
-|[[Banana]]|[[Banana Mash]]|
-|[[Coconut]]|[[Coconut Chunk]]|
-|[[Coconut Chunk]]|[[Coconut Mash]]|
-|[[Mango]]|[[Mango Mash]]|
-|[[Peach]]|[[Peach Mash]]|
-|[[Strawberry]]|[[Strawberry Mash]]|
-|[[Blueberry]]|[[Blueberry Mash]]|
-|[[Raspberry]]|[[Raspberry Mash]]|
-|[[Blackberry]]|[[Blackberry Mash]]|
-|Sugar Cane|2x Sugar|
+<details><summary>Item List</summary>
+
+* Allium
+* Apple
+* Azure Bluet
+* [[Banana]]
+* [[Biomass]]
+* [[Blackberry]]
+* Blaze Rod
+* Blue Orchid
+* [[Blueberry]]
+* Bone
+* Bone Meal
+* Breeze Rod
+* Cactus Flower
+* Cocoa Beans
+* [[Maize]]
+* Cornflower
+* Dandelion
+* [[Dragon Fruit]]
+* Glow Berries
+* Ink Sac
+* Lilac
+* Lily of the Valley
+* [[Mango]]
+* Melon Slice
+* Orange Tulip
+* Oxeye Daisy
+* [[Peach]]
+* Peony
+* Pink Petals
+* Pink Tulip
+* Pitcher Plant
+* Poppy
+* [[Raspberry]]
+* Red Tulip
+* Rose Bush
+* [[Strawberry]]
+* Sugar Cane
+* Sunflower
+* Sweet Berries
+* [[Taiga Beans]]
+* Torchflower
+* Wheat
+* White Tulip
+* Wither Rose
+
+</details>
 
 ### Advancements
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |![wake up and grind icon](https://github.com/user-attachments/assets/2034fe79-1790-4238-aacf-e18ab9468d1d)|[[Wake Up and Grind\|Advancements#wake-up-and-grind]]|Obtain a **Mortar & Pestle**|[Extra Dietary Options](https://github.com/regfunkid/reg-more-foods/wiki/Advancements#extra-dietary-options)|--| `rmf:wake_up_grinding`
+|![chef kitchen icon](https://github.com/user-attachments/assets/307137fb-fe07-4dee-89c0-65bb04ce49dc)|[[Chef's Kitchen\|Advancements#chef-kitchen]]|Obtain a Mortar & Pestle, a Shaker Cup, a Cleaver, a Frying Pan, a Baking Pan, a Mixing Bowl, a Chef's Hat, and a Chef's Apron|[[Kitchen Essencials\|Advancements#kitchen-essencials]]|Have one of each item in the list in your inventory. It doesn't have to be all at once--obtaining one of the items will keep that item logged.|`rmf:chef_kitchen`
 
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![mortar and pestle icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/222418c2-a2fa-4afc-8ecf-afa9bcad83a4)|Mortar & Pestle|`rmf:mortar_and_pestle`|
+|![mortar and pestle icon](https://github.com/user-attachments/assets/f573a919-04c8-462e-adb2-9a0e244437e1)|Mortar & Pestle|`rmf:mortar_and_pestle`|
 
 ### History
 |Version|Changes|
 |:-:|-|
 |[[v1.2]]|- Added Mortar & Pestle|
+|[[v1.2.1]]|- The Mortar & Pestle can now be used on Dye Recipes and some 1-Ingredient recipes to double their results<br>- Mortar & Pestles no longer remove the ingredient used from the inventory if the user is in Creative Mode<br>- Fixed a bug with the item not working when used|
+|[[v1.2.2]]|- Fixed the bug with the item not working (again) (for real this time)|
+|[[v1.3.0a\|v1.3a]]|- Added a new subtitle for the Mortar & Pestle being used<br>- Mortar & Pestles placed in Item Frames now display a 3D model|
+|[[v1.3.0b\|v1.3b]]|- Functionally changed how Mortar & Pestles process items (through holding the Use Key instead of the Crouch Key)<br>- Separated the Shaker Cup recipe from the Mortar & Pestle recipes in the Recipe Book<br>- Changed the recipe group for the Mortar & Pestle recipes to `mortar_and_pestle` (from `smoothie`)<br>- Changed the translation text for using the Mortar & Pestle without a valid ingredient|
