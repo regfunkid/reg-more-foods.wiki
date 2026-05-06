@@ -74,7 +74,7 @@ The following items can be processed in a **Mortar & Pestle**.
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
-|![wake up and grind icon](https://github.com/user-attachments/assets/2034fe79-1790-4238-aacf-e18ab9468d1d)|[[Wake Up and Grind\|Advancements#wake-up-and-grind]]|Obtain a **Mortar & Pestle**|[Extra Dietary Options](https://github.com/regfunkid/reg-more-foods/wiki/Advancements#extra-dietary-options)|--| `rmf:wake_up_grinding`
+|![wake up and grind icon](https://github.com/user-attachments/assets/2034fe79-1790-4238-aacf-e18ab9468d1d)|[[Wake Up and Grind\|Advancements#wake-up-and-grind]]|Obtain a **Mortar & Pestle**|[Extra Dietary Options](https://github.com/regfunkid/reg-more-foods/wiki/Advancements#extra-dietary-options)|Have a **Mortar & Pestle** in your inventory.| `rmf:wake_up_grinding`
 |![chef kitchen icon](https://github.com/user-attachments/assets/307137fb-fe07-4dee-89c0-65bb04ce49dc)|[[Chef's Kitchen\|Advancements#chef-kitchen]]|Obtain a Mortar & Pestle, a Shaker Cup, a Cleaver, a Frying Pan, a Baking Pan, a Mixing Bowl, a Chef's Hat, and a Chef's Apron|[[Kitchen Essencials\|Advancements#kitchen-essencials]]|Have one of each item in the list in your inventory. It doesn't have to be all at once--obtaining one of the items will keep that item logged.|`rmf:chef_kitchen`
 
 ### Data
