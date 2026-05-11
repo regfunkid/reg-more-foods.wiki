@@ -9,7 +9,7 @@
 |Stackable: Yes (64)|
 
 ### Obtaining
-#### Crafting
+#### Pan Frying
 |Ingredients|Recipe|
 |-|-|
 |1x [[Frying Pan]], 1x [[Bone-In Ham]] |![cooked ham recipe](https://github.com/user-attachments/assets/813e920a-8325-4a27-988c-bc5526337b31)|
