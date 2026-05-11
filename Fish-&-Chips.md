@@ -6,7 +6,6 @@
 |Rarity Color: Common|
 |Nutrition: 9 (4.5 🍗)|
 |Saturation: 8|
-|Use Time: 2.7 Seconds|
 |Stackable: Yes (64)|
 
 ### Obtaining
@@ -14,7 +13,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|1x Cooked Cod/Salmon, <br>1x [[Assorted Seasoning]], 1x Baked Potato |![fish_and_chips](https://github.com/user-attachments/assets/8c59406b-e25a-4863-8efc-b4e890debb5d)|
+|1x Cooked Cod/Salmon, <br>1x [[Assorted Seasoning]], 1x Baked Potato |![fish_and_chips](https://github.com/user-attachments/assets/fb368d08-6b56-48f1-abcf-dfc87238f423)|
 
 ### Usage
 Eating **Fish & Chips** restores 9 Hunger Points (4.5 🍗) and 8 Saturation.
@@ -34,4 +33,4 @@ It takes 2.7 seconds to consume this item.
 |:-:|-|
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Fish & Chips|
 |[[v1.1]]|- Tweaked the food and saturation values for Fish & Chips (undocumented :c)|
-|[[v1.2]]|- Nerfed Fish & Chips by increasing the time to eat to 2.7 seconds (from 2 seconds)<br>- Fish & Chips now requires [[Assorted Seasoning]] to craft|
+|[[v1.2]]|- Nerfed Fish & Chips by increasing the time to eat to 2.7 seconds (from 2 seconds)<br>- Fish & Chips now requires Assorted Seasoning to craft|
