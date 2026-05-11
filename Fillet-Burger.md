@@ -13,7 +13,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|2x Bread, <br>2x Raw Cod/Raw Salmon, 1x [[Cheese]] |![fillet_burger](https://github.com/user-attachments/assets/6d77220e-a224-459a-b5e6-79f7cd0ed8dc)|
+|2x Bread, <br>2x Raw Cod/Raw Salmon, <br>1x [[Cheese]]/[[Cottage Cheese]] |![fillet_burger](https://github.com/user-attachments/assets/6d77220e-a224-459a-b5e6-79f7cd0ed8dc)|
 
 ### Usage
 Eating a **Fillet Burger** restores 12 Hunger Points (6 🍗) and 9 Saturation.
