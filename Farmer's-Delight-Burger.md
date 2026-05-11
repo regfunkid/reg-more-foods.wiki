@@ -8,7 +8,6 @@ The item is a reference to one of the mods that inspired *Reg's More Foods*, bei
 |Rarity Color: Common|
 |Nutrition: 15 (7.5 🍗)|
 |Saturation: 14|
-|Use Time: 3 Seconds|
 |Stackable: Yes (64)|
 
 ### Obtaining
@@ -16,7 +15,7 @@ The item is a reference to one of the mods that inspired *Reg's More Foods*, bei
 
 |Ingredients|Recipe|
 |-|-|
-|3x Bread, 1x Leaves/Carrot/Dried Kelp, <br>1x [[Tomato]], 2x Raw Beef, 1x [[Cheese]] |![farmer_burger](https://github.com/user-attachments/assets/d978adb4-25fa-4355-b528-52fe28213a60)|
+|3x Bread, 1x [[Lettuce Leaf]] <br>1x [[Tomato]], 2x Raw Beef/Raw Porkchop, <br>1x [[Cheese]]/[[Cottage Cheese]]|![farmer_burger](https://github.com/user-attachments/assets/1c8e3b94-ebb8-4da6-9067-ce0ae0489cf2)|
 
 ### Usage
 Eating a **Farmer's Delight Burger** restores 15 Hunger Points (7.5 🍗) and 14 Saturation.
@@ -36,3 +35,4 @@ Eating a **Farmer's Delight Burger** restores 15 Hunger Points (7.5 🍗) and 14
 |Version|Changes|
 |:-:|-|
 |[[v1.2]]|- Added Farmer's Delight Burgers|
+|[[v1.3.0a\|v1.3a]]|- Farmer's Delight Burgers can now be crafted with Porkchops|
