@@ -1,12 +1,20 @@
 **Chocolate Cake Slices** are an [[appetizer|Food-Classifications#appetizers]] that can be consumed for a very small amount of nutrition and almost no saturation. <br>It was added in [[Version 1.1|v1.1]].
 
+### Overview
+|Chocolate Cake Slice|
+|:-:|
+|![chocolate cake slice big icon](https://github.com/user-attachments/assets/3a507bd8-38ac-4f54-9cce-afd66256659a)|
+|Rarity Color: Common|
+|Nutrition: 2 (1 🍗)|
+|Saturation: 0.4|
+|Stackable: Yes (64)|
+
 ### Obtaining
-#### Crafting
+#### Slicing & Dicing
 
 |Ingredients|Recipe|
 |-|-|
 |[[Chocolate Cake]] in a [[Cutting Board]]|![chocolate cake slice recipe](https://github.com/user-attachments/assets/e9c11fa1-0b7c-430c-8da1-0dcf4f33859f)|
-
 
 ### Usage
 Eating a **Chocolate Cake Slice** restores 2 Hunger Points (1 🍗) and 0.4 saturation.
@@ -22,7 +30,7 @@ Eating it grants a level 1 Speed status effect for 5 seconds.
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![chocolate cake slice icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/bebad3e0-e6a0-4654-a2f7-11d8b7ef1206)|Chocolate Cake Slice|`rmf:chocolate_cake_slice`|
+|![chocolate cake slice small icon](https://github.com/user-attachments/assets/adfb9b56-5844-4b31-9dc0-79e3d76b4ca2)|Chocolate Cake Slice|`rmf:chocolate_cake_slice`|
 ### History
 |Version|Changes|
 |:-:|-|
