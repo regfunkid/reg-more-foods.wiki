@@ -25,7 +25,7 @@ Reg's More Foods has a number of Sides for the player to pick from. Here's a lis
 * [[Fried Egg]]
 * [[Fried Tofu]]
 * [[Glazed Donut]]
-* [[Granola Bar]]
+* [[Bar of Granola]]
 * [[Hard Boiled Egg]]
 * [[Honeyball]]
 * [[Lemon]]
