@@ -16,7 +16,7 @@
 |5x Iron Ingot, 1x Glass Bottle|![shaker cup recipe](https://github.com/user-attachments/assets/d70bcddb-fa81-42c1-850a-fc8c5c8d2d72)|
 
 ### Usage
-The **Shaker Cup** functions identically to the [[Mortar & Pestle]]. The main difference is that it utilizes its own form of Sequenced Crafting--when all the ingredients for a recipe have been added in order, it will be crafted automatically. For the **Shaker Cup**, the recipe will be "prepared" rather than fully crafted.
+The **Shaker Cup** functions identically to the [[Mortar & Pestle]]. The main difference is that it utilizes its own form of [[Sequenced Crafting]]--when all the ingredients for a recipe have been added in order, it will be crafted automatically. For the **Shaker Cup**, the recipe will be "prepared" rather than fully crafted.
 <br>**Shaker Cups** can be emptied early by holding the Crouch Key and using them with an empty offhand. This however will remove the contents within, which wastes them.
 
 Once a recipe is "prepared", hold the Use Key to shake the contents of the cup into the finished drink. Now, you can pour the drink into a Glass Bottle (have a Glass Bottle in your offhand) to enjoy!
