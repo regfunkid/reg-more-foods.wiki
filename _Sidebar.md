@@ -11,6 +11,7 @@
 * [[Datapack Tags]]
 * [[Food Classifications]]
 * [[Misc Items]]
+* [[Sequenced Crafting]]
 ## Changelogs
 <details><summary>Version 1.4</summary>
 
