@@ -15,7 +15,7 @@
 |5x Wooden Planks, 1x Bowl|![cutting board recipe](https://github.com/user-attachments/assets/e6f9ddc9-7db8-4e06-abf0-65baec128ce8)|
 
 ### Usage
-When a valid ingredient is held in the offhand, using a **Mixing Bowl** will add that item to the bowl. Recipes are created automatically through Sequenced Crafting--when all the ingredients making up the recipe have been added in order, the crafted item will be given to the player.
+When a valid ingredient is held in the offhand, using a **Mixing Bowl** will add that item to the bowl. Recipes are created automatically through [[Sequenced Crafting]]--when all the ingredients making up the recipe have been added in order, the crafted item will be given to the player.
 
 Mixing Bowls can be cleared of ingredients by holding the Crouch Key and pressing the Use Key. This is wasteful however, as any items in the bowl are thrown out.
 
