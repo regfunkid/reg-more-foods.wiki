@@ -1,5 +1,6 @@
 **Grilled(?) Cheese Sandwiches** are an [[entrée|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#entrée]] that can be consumed for a large amount of nutrition and medium amount of saturation. The question mark in the name comes from the item somehow being grilled when crafted. <br>It was added in [[Version 1.1 (The Gourmand Update)|v1.1]].
 
+Fun fact! I actually already made this page back in 2025, forgot, and recreated it by hand. Whoopsies!<br>The old page was deleted in case you had a link to it, sorry.
 ### Overview
 |Grilled(?) Cheese Sandwich|
 |:-:|
