@@ -12,6 +12,7 @@ Reg's More Foods has a collection of Miscellaneous Items that the player can use
 * [[Crowbar]]
 * [[Cutting Board]]
 * [[Diamond Shears]]
+* [[Fire Extinguisher]]
 * [[Frying Pan]]
 * [[Glass Bottle Display]]
 * [[Glass Item Frame]]
