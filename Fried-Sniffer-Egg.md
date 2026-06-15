@@ -34,3 +34,4 @@ It takes 2 seconds to consume this item.
 |Version|Changes|
 |:-:|-|
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Fried Sniffer Eggs|
+|[[v1.2]]|- Reduced the Hunger Points of Fried Sniffer Eggs to 12 (from 16)|
