@@ -13,9 +13,13 @@
 * [[Misc Items]]
 * [[Sequenced Crafting]]
 ## Changelogs
+<details><summary>Version 1.5</summary>
+
+* [[v1.5 (Table Dressing Update|v1.5]] <-- Current Version!
+</details>
 <details><summary>Version 1.4</summary>
 
-* [[v1.4.1]] <-- Current Version!
+* [[v1.4.1]]
 * [[v1.4|v1.4]]
 </details>
 <details><summary>Version 1.3</summary>
