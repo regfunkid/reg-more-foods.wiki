@@ -15,7 +15,7 @@
 ## Changelogs
 <details><summary>Version 1.5</summary>
 
-* [[v1.5 (Table Dressing Update)|v1.5]] <-- Current Version!
+* [[v1.5 (Table Dressing Update)|v1.5]]
 </details>
 <details><summary>Version 1.4</summary>
 
