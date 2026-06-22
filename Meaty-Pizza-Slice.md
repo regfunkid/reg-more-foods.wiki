@@ -5,15 +5,14 @@
 |![Meaty Pizza Slice (big icon)](https://github.com/user-attachments/assets/e48033ca-f1dc-4448-8534-703df4169718)|
 |Nutrition: 9 (4.5 🍗)|
 |Saturation: 12|
-|Use Time: 2 Seconds|
-|Stackable: Yes (64)|
+|Stackable: Yes (8)|
 
 ### Obtaining
 #### Crafting
 
 |Ingredients|Recipe|
 |:-:|-|
-|2x [[Cheese]], 1x Cooked Meat Item, <br>3x [[Tomato Sauce]], 2x Wheat, 1x Egg|![meaty_pizza_slice](https://github.com/user-attachments/assets/2568c0b1-f7d2-430c-87f5-13d915ed3bde)|
+|2x [[Cheese]]/[[Cottage Cheese]], <br>1x [[Cooked Meat Item\|RMF-Item-Tags#rmfcooked_meats]], <br>3x [[Tomato Sauce]], 2x Wheat, 1x Egg|![meaty_pizza_slice](https://github.com/user-attachments/assets/8e239be6-3e5f-4bd7-a43d-d703930da489)|
 
 ### Usage
 Eating a **Meaty Pizza Slice** restores 9 Hunger Points (4.5 🍗) and 12 Saturation.
@@ -31,4 +30,6 @@ It takes 2 seconds to fully consume this item.
 ### History
 |Version|Changes|
 |:-:|-|
-|[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Meaty Pizza Slices|
+|[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Pizza Slices|
+|[[v1.0]]|- Renamed "Pizza Slice" to "Meaty Pizza Slice"|
+|[[v1.5]]|- Pizzas now have a max item count of 8 (from 64)<br>- All Pizza Recipes have had their outputs increased by 1 (using Wheat crafts 2 Slices, and Dough crafts 4 slices per recipe)|
