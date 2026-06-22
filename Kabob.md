@@ -15,7 +15,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|1x Cooked Meat Item, 1x Vegetable, <br>1x Stick|![kabob](https://github.com/user-attachments/assets/1516110f-4b6d-4d0a-9807-65fba0e8fb52)|
+|1x [[Cooked Meat\|RMF-Item-Tags#rmfcooked_meats]], 1x [[Vegetable\|RMF-Item-Tags#rmfvegetables]], <br>1x Stick|![kabob](https://github.com/user-attachments/assets/1516110f-4b6d-4d0a-9807-65fba0e8fb52)|
 
 ### Usage
 A **Kabob** can be eaten up to 3 times, with each level restoring 6 Hunger Points (3 🍗) and a different amount of Saturation:
@@ -41,3 +41,4 @@ When fully consumed, this item gives back a Stick to the player.
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Kabobs|
 |[[v1.1]]|- Changed the system Kabobs use to utilize 24w19a's food system<br>- Kabobs can now be stacked to 3 (from 1)<br>- Fixed a bug where Kabobs more to the next available slot when consumed, instead of replacing the player's mainhand [(RMF-6)](https://github.com/regfunkid/reg-more-foods/issues/6)|
 |[[v1.2]]|- Kabobs no longer have a "damage indicator" to show how much they've been eaten<br>- Kabobs can now be stacked up to 3 times in the same slot<br>- The Max Stack Size of most foods has been removed, making this item stackable to 64 (from 3) (wait, what were those last 2 changes for if I was just going to remove it altogether??)|
+|[[v1.4]]|- Tweaked the texture of Kabobs slightly (slight enough that I'm not going to bother updating the texture on the wiki)|
