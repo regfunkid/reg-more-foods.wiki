@@ -28,8 +28,8 @@ It takes 2.5 seconds to consume this item, and doing so applies Glowing I for 10
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![Glowing PB&J Sandwich (small icon)](https://github.com/user-attachments/assets/30ebdeb1-88da-4874-9bba-c4bcd3735211)|Glwoing PB&J Sandwich|`rmf:glow_pbj_sandwich`|
+|![Glowing PB&J Sandwich (small icon)](https://github.com/user-attachments/assets/30ebdeb1-88da-4874-9bba-c4bcd3735211)|Glowing PB&J Sandwich|`rmf:glow_pbj_sandwich`|
 ### History
 |Version|Changes|
 |:-:|-|
-|[[v1.4]]|- Added Glowing PB&J Sandwich|
+|[[v1.4]]|- Added Glowing PB&J Sandwiches|
