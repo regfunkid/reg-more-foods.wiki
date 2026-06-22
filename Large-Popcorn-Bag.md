@@ -24,7 +24,7 @@ Eating a **Large Popcorn Bag** restores 18 Hunger Points (9 🍗) and 13.5 Satur
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |![the gourmand icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/79abbc9a-1832-439c-8c63-f2a105dfb1b1)|[[The Gourmand\|Advancements#the-gourmand]]|Eat every consumable item added by Reg's More Foods, and probably still be hungry somehow|[[Reg's More Foods\|Advancements#regs-more-foods]]|Consume *all* food and drink items added by the Reg's More Foods| `rmf:the_gourmand`
-|![watching the show icon](https://github.com/user-attachments/assets/88571653-5301-424b-91e5-a9d05bad9f61)|[[Watching The Show\|Advancements#Watching-The-Show]]|Sit inside and eat a bag (or bucket!) of Popcorn while it's raining or thundering outside. <br>Who needs a theatre when nature can provide the movie?|[[Reg's More Foods\|Advancements#regs-more-foods]]|Consume either a [[Small\|Small Popcorn Bag]], [[Medium\|Medium Popcorn Bag]] or **Large Popcorn Bag** or a Popcorn Bucket while under a solid block when it is raining or thundering| `rmf:watching_the_show`
+|![watching the show icon](https://github.com/user-attachments/assets/88571653-5301-424b-91e5-a9d05bad9f61)|[[Watching The Show\|Advancements#Watching-The-Show]]|Sit inside and eat a bag (or bucket!) of Popcorn while it's raining or thundering outside. <br>Who needs a theatre when nature can provide the movie?|[[Reg's More Foods\|Advancements#regs-more-foods]]|Consume either a [[Small\|Small Popcorn Bag]], [[Medium\|Medium Popcorn Bag]] or **Large Popcorn Bag** or a [[Bucket of Popcorn]] while under a solid block while it is raining or thundering| `rmf:watching_the_show`
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
