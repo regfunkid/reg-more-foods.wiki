@@ -1,4 +1,4 @@
-**Veggie Burritos** are an [[entrée|Food-Classifications#entrées]] that can be consumed for a medium amount of nutrition and saturation. <br>They were added in [[Version 1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]].
+**Veggie Burritos** are an [[entrée|Food-Classifications#entrées]] that can be consumed for a medium amount of nutrition and saturation. <br>They were probably added in [[Version 1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]].
 ### Overview
 |Veggie Burrito|
 |:-:|
@@ -6,7 +6,6 @@
 |Rarity Color: Common|
 |Nutrition: 9 (4.5 🍗)|
 |Saturation: 9|
-|Use Time: 2.4 Seconds|
 |Stackable: Yes (64)|
 
 ### Obtaining
@@ -14,7 +13,7 @@
 
 |Ingredients|Recipe|
 |-|-|
-|6x Wheat, 1x [[Cheese]], <br>1x Mushroom Stew, 1x Vegetable Item|![veg_burrito](https://github.com/user-attachments/assets/37e57fd9-d123-4b87-bbdb-6fe5b0fd1665)|
+|6x Wheat, 1x [[Cheese]]/[[Cottage Cheese]], <br>1x Mushroom Stew, 1x [[Vegetable\|RMF-Item-Tags#rmfvegetables]]|![veg_burrito](https://github.com/user-attachments/assets/37e57fd9-d123-4b87-bbdb-6fe5b0fd1665)|
 
 ### Usage
 Eating a **Veggie Burrito** restores 9 Hunger Points (4.5 🍗) and 9 Saturation.
@@ -28,9 +27,10 @@ It takes 2.4 seconds to fully consume the item.
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![Veggie Burrito (small icon)](https://github.com/user-attachments/assets/8804bac1-ff44-414f-9a22-0fa6ac294cb9)|Burrito|`rmf:burrito`|
+|![Veggie Burrito (small icon)](https://github.com/user-attachments/assets/8804bac1-ff44-414f-9a22-0fa6ac294cb9)|Veggie Burrito|`rmf:veg_burrito`|
 ### History
 |Version|Changes|
 |:-:|-|
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Veggie Burritos|
 |[[v1.2]]|- The Burrito recipe(s) now output 1 Burrito instead of 3|
+|[[v1.5]]|- Crafting Burritos and Veggie Burritos from Dough now output 2 of their recipe (from 1)|
