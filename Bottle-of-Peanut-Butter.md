@@ -1,9 +1,9 @@
 **Bottles of Peanut Butter** are a [[starter|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#starter]] that can be consumed for a medium amount of nutrition and saturation. <br>They were added in [[Version 1.4|v1.4]].
 
 ### Overview
-|Baguette|
+|Peanut Butter|
 |:-:|
-|![baguette](https://github.com/user-attachments/assets/f455ee1f-62a9-4c7e-b9d5-9b3821189995)|
+|![big icon](https://github.com/user-attachments/assets/f455ee1f-62a9-4c7e-b9d5-9b3821189995)|
 |Rarity Color: Common|
 |Nutrition: 8 (4 🍗)|
 |Saturation: 5|
