@@ -3,10 +3,9 @@
 ### Overview
 |Bowl of Chicken Parmesan|
 |:-:|
-|![Chicken Parmesan (big icon)](https://github.com/user-attachments/assets/c9d8d091-105a-401e-a11b-a8b14d87a5e3)|
+|![Chicken Parmesan (big icon)](https://github.com/user-attachments/assets/6b1f6653-a661-45a8-8660-755479eb60db)|
 |Nutrition: 8 (4 🍗)|
 |Saturation: 9|
-|Use Time: 3.22 Seconds|
 |Stackable: Yes (64)|
 
 ### Obtaining
@@ -14,12 +13,12 @@
 
 |Ingredients|Recipe|
 |-|-|
-|2x [[Tomato Sauce]], 1x Cooked Chicken, <br>2x [[Cheese]], 1x [[Assorted Seasoning]]|![chicken_parmesan](https://github.com/user-attachments/assets/47bf9383-5d96-463d-8218-534e9f96f440)|
+|2x [[Tomato Sauce]], 1x Cooked Chicken, <br>2x [[Cheese]]/[[Cottage Cheese]], <br>1x [[Assorted Seasoning]]|![chicken_parmesan](https://github.com/user-attachments/assets/03564648-0c86-48ac-9028-21faceacac51)|
 
 ### Usage
 Eating a **Bowl of Chicken Parmesan** restores 8 Hunger Points (4 🍗) and 9 Saturation.
 
-It takes 3.22 seconds to consume this item.
+It takes 2 seconds to consume this item.
 
 ### Advancements
 
@@ -35,3 +34,4 @@ It takes 3.22 seconds to consume this item.
 |:-:|-|
 |[[v1.1]]|- Added Chicken Parmesan|
 |[[v1.2]]|- Chicken Parmesan now takes 3.22 seconds to eat (from 3)<br>- It now restores 8 Hunger Points (from 10)<br>- It now restores 9 Saturation (from 12)<br>- The texture has also been updated to look a little less garbage<br>- It is now a "Bowl" Food<br>- It has been renamed to "Bowl of Chicken Parmesan"<br>- The recipe now gives 2 Bowls of Chicken Parmesan|
+|[[v1.2.1]]|- Chicken Parmesan now takes 2 seconds to eat (from 3.22) (glad you changed your mind about it, good lord)|
