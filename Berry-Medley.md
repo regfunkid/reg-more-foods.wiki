@@ -10,7 +10,7 @@
 |Stackable: Yes (64)|
 ### Obtaining
 #### Mixing
-|Ingredients|Recipe|
+|Order of Ingredients|Recipe|
 |:-:|-|
 |4x Any Berry<br>(Strawberry, Blueberry, Raspberry, Blackberry)|![berry bowl recipe](https://github.com/user-attachments/assets/fc359dc1-75a8-4784-9f8a-e7e0a7192887)|
 
