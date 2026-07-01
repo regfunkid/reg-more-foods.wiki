@@ -1,21 +1,22 @@
 **Apple Pie** is a [[starter|Food-Classifications#starters]] that can be consumed for a medium amount of nutrition and saturation. <br>It was added in [[Version 1.0-alpha|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]].
+
 ### Overview
 |Apple Juice|
 |:-:|
-|![apple pie](https://github.com/regfunkid/reg-more-foods/assets/51795854/494e4ba7-889d-4be1-ad81-d36092876548)|
+|![apple pie](https://github.com/user-attachments/assets/18db9da5-2cdc-48ae-b389-ee90df1ad45b)|
 |Rarity Color: Common|
 |Nutrition: 8 (4 🍗)|
-|Saturation: 4.8|
+|Saturation: 9|
 |Stackable: Yes (64)|
 ### Obtaining
 #### Crafting
 
 |Ingredients|Recipe|
 |-|-|
-|3x Apples, 2x Wheat, 2x Sugar, <br>1x Milk Bucket, 1x Egg |![apple pie recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/3b1aa6a0-2a56-4d22-8a3a-a240142d60e3)|
+|2x Apples, 1x Sugar, 1x Egg|![apple pie recipe](https://github.com/user-attachments/assets/311cb3be-f513-4dbd-9425-b68963926dc6)|
 
 ### Usage
-Eating **Apple Pie** restores 8 Hunger Points (4 🍗) and 4.8 saturation.
+Eating **Apple Pie** restores 8 Hunger Points (4 🍗) and 9 saturation.
 
 ### Advancements
 
@@ -25,9 +26,11 @@ Eating **Apple Pie** restores 8 Hunger Points (4 🍗) and 4.8 saturation.
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![apple pie icon](https://github.com/regfunkid/reg-more-foods/assets/51795854/0ea2d289-dea3-4117-baf3-b393d5026c15)|Apple Pie|`rmf:apple_pie`|
+|![apple pie icon](https://github.com/user-attachments/assets/1476173e-a633-480a-9694-b6fa03d2146c)|Apple Pie|`rmf:apple_pie`|
 ### History
 |Version|Changes|
 |:-:|-|
 |[[v1.0-alpha\|https://github.com/regfunkid/reg-more-foods/wiki/v1.0%E2%80%90alpha]]|- Added Apple Pie|
 |[[v1.1]]|- Updated the Apple Pie textures<br>- Grouped Apple Pies and Apple Pie Slices together in the Recipe Book|
+|[[v1.2]]|- Apple Pie's recipe is now Shapeless|
+|[[v1.3.0b\|v1.3b]]|- Apple Pie now restores 9 Saturation (from 4.8)<br>- Apple Pie is now compostable<br>- Apple Pie is now crafted from 2 Apples, 1 Sugar, and 1 Egg<br>- Removed the recipe for crafting Apple Pie from Dough|
