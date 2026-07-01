@@ -1,4 +1,4 @@
-**Baguettes** are an [[appetizer|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#appetizers]] that can be consumed for a medium amount of nutrition and saturation. <br>They were added in [[Version 1.1|v1.1]].
+**Baguettes** are an [[starter|https://github.com/regfunkid/reg-more-foods/wiki/Food-Classifications#starters]] that can be consumed for a medium amount of nutrition and saturation. <br>They were added in [[Version 1.1|v1.1]].
 
 ### Overview
 |Baguette|
