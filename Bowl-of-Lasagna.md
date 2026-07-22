@@ -16,7 +16,7 @@
 |1x [[Cheese]], 1x Raw Beef/Pork/Mutton, <br>1x [[Pasta]], 1x [[Tomato]], 1x Bowl|![lasagna](https://github.com/user-attachments/assets/9ffc81cc-1c8d-4058-9eb7-3c50449ebea9)|
 
 ### Usage
-Eating a **Bowl of Chicken Parmesan** restores 8 Hunger Points (4 🍗) and 14.4 Saturation.
+Eating a **Bowl of Lasagna** restores 8 Hunger Points (4 🍗) and 14.4 Saturation.
 
 ### Advancements
 
