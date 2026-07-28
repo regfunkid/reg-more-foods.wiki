@@ -11,7 +11,7 @@
 * [[Datapack Subfolders]]
 * [[Food Classifications]]
 * [[Misc Items]]
-* [[Sequenced Crafting]]
+* [[Sequenced Crafting Tutorial]]
 ## Changelogs
 <details><summary>Version 1.5</summary>
 
