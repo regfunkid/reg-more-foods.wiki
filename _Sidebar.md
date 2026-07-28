@@ -8,7 +8,7 @@
 ### [[Ingredients]] 
 ## Other Information
 * [[Advancements]]
-* [[Datapack Tags]]
+* [[Datapack Subfolders]]
 * [[Food Classifications]]
 * [[Misc Items]]
 * [[Sequenced Crafting]]
