@@ -1,4 +1,5 @@
 **Sequenced Crafting** is a new form of crafting that *Reg's More Foods* adds to allow players to craft certain items which would otherwise be difficult to create (due to datapack limitations). This page is a tutorial of sorts on how to use it.
+<br>Should Mojang add a proper way of crafting items in the Crafting Table (in other words, allowing datapack creators to add their own custom Namespaced IDs to items), this page will be archived.
 
 Both the [[Shaker Cup]] and [[Mixing Bowl]] use **Sequenced Crafting**, although Shaker Cups don't name the system specifically.
 <br>If you make a mistake crafting an recipe with either crafting device, you can press the Use Key while holding Crouch to empty out the item.
