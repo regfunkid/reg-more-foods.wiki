@@ -17,7 +17,7 @@
 ### Usage
 Eating (drinking?) a **Bottle of Peanut Butter** restores 8 Hunger Points (4 🍗) and 5 saturation.
 
-It is also used for crafting [[PB&J Sandwiches|PB&J Sandwich]].
+It is also used for crafting [[PB&J Sandwiches|PB&J Sandwich]] & [[Glowing PB&J Sandwiches|Glowing PB&J Sandwich]].
 ### Advancements
 
 |Icon|Advancement Name|In-Game Description|Parent|Actual Requirements|Resource Location|
