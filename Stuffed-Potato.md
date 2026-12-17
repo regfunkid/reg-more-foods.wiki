@@ -13,7 +13,7 @@
 
 |Ingredients|Recipe|
 |:-:|-|
-|1x Baked Potato, 1x [[Cooked Meat\|RMF-Item-Tags#rmfcooked_meats]], <br>1x [[Veg Burrito Ingredients(?)\|RMF-Item-Tags#rmfveg_burrito_ingredients]], 1x Milk|![stuffed_potato](https://github.com/user-attachments/assets/884affd5-eb97-4ac8-8083-237604d39e33)|
+|1x Baked Potato, 1x [[Raw Meat\|RMF-Item-Tags#rmfraw_meats]], <br>1x [[Veg Burrito Ingredients(?)\|RMF-Item-Tags#rmfveg_burrito_ingredients]], 1x Milk|![stuffed_potato](https://github.com/user-attachments/assets/54b11eb5-5462-4a27-9c6c-39bda445ee97)|
 
 ### Usage
 Eating a **Stuffed Potato** restores 9 Hunger Points (4.5 🍗) and 10 Saturation.
@@ -34,3 +34,4 @@ It takes 2.2 seconds to fully consume this item.
 |[[v1.0-beta\|v1.0‐beta]]|- Added Stuffed Potatoes|
 |[[v1.3.0a\|v1.3a]]|- Stuffed Potatoes now take 2.2 seconds to consume|
 |[[v1.3.0b\|v1.3b]]|- Stuffed Potatoes now restore 10 Saturation (from 7)|
+|[[v1.5.2]]|- Stuffed Potatoes are now crafted from only raw meats, instead of cooked ones|
