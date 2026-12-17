@@ -7,10 +7,13 @@
 |Stackable: No|
 ### Obtaining
 #### Crafting
-Currently, there are 14 different **Mortar & Pestle** item variants. A Stone variant, a Brick variant, and one for each wood type. Each one can be displayed in an Item Frame.
+Currently, there are 15 different **Mortar & Pestle** item variants. A Stone variant, a Brick variant, and one for each wood type. Each one can be displayed in an Item Frame.
+
+Versions using specific wood types must be crafted with only those wood types. I'm sure you understand.
 |Ingredients|Recipe|
 |-|-|
 |3x Stone, 1x Stick|![mortar and pestle recipe](https://github.com/regfunkid/reg-more-foods/assets/51795854/8ced9ab3-afcb-46d6-9e3f-d3ae7f0e2c26)|
+|3x Stone, 1x Stick, <br>3x Any Wood Type|![mortar and pestle with wood recipe](https://github.com/user-attachments/assets/688c468f-791a-4210-b0ce-27f2769589ee)|
 
 ### Usage
 To use the **Mortar & Pestle**, hold a valid ingredient in the offhand and press the Use Key.
@@ -90,3 +93,4 @@ The following items can be processed in a **Mortar & Pestle**.
 |[[v1.2.2]]|- Fixed the bug with the item not working (again) (for real this time)|
 |[[v1.3.0a\|v1.3a]]|- Added a new subtitle for the Mortar & Pestle being used<br>- Mortar & Pestles placed in Item Frames now display a 3D model|
 |[[v1.3.0b\|v1.3b]]|- Functionally changed how Mortar & Pestles process items (through holding the Use Key instead of the Crouch Key)<br>- Separated the Shaker Cup recipe from the Mortar & Pestle recipes in the Recipe Book<br>- Changed the recipe group for the Mortar & Pestle recipes to `mortar_and_pestle` (from `smoothie`)<br>- Changed the translation text for using the Mortar & Pestle without a valid ingredient|
+|[[v1.5.2]]|- Added a Mortar & Pestle type for Poplar Planks|
